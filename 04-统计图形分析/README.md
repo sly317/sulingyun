@@ -17,10 +17,18 @@
 - [RAWGraphs 应用仓库](https://github.com/rawgraphs/rawgraphs-app)
 - [应用 README](https://github.com/rawgraphs/rawgraphs-app/blob/master/README.md)：说明RAWGraphs以表格数据（包括CSV、电子表格等）为输入，支持生成SVG矢量可视化。
 - [图形注册文件 src/charts.js](https://github.com/rawgraphs/rawgraphs-app/blob/master/src/charts.js)：查看应用引用和注册的图形清单。
-- [依赖说明 package.json](https://github.com/rawgraphs/rawgraphs-app/blob/master/package.json)：应用依赖 `@rawgraphs/rawgraphs-charts`、`@rawgraphs/rawgraphs-core` 等包。**图形算法与字段映射细节需要进一步阅读对应包的实现**。
+- [依赖说明 package.json](https://github.com/rawgraphs/rawgraphs-app/blob/master/package.json)：应用依赖 @rawgraphs/rawgraphs-charts、@rawgraphs/rawgraphs-core 等包。**图形算法与字段映射细节需要进一步阅读对应包的实现**。
 
 ## 当前研究状态
 
 已对以上README、图形注册文件和依赖配置进行**初步阅读**。本次按要求只建立目录与用途说明，不新增具体图表方法、数据集、图片或统计结论，也不修改01、02的内容。
 
 后续收到明确分析指令后，再逐项检查图形的数据字段要求、统计计算与视觉映射，并记录代码依据、适用前提、可验证案例及错误使用的风险。
+
+## 本次补充的研究文档
+
+- [00 统计图形分析说明](./00-统计图形分析说明.md)
+- [01 统计图形数据模型与编码机制](./01-统计图形数据模型与编码机制.md)
+- [02 统计图形目录与选型映射表](./02-31种统计图形全目录与选型映射表.md)
+- [03 统计图形实战应用与变体汇编](./03-统计图形实战应用与变体汇编.md)
+- [案例统计图形索引](./案例统计图形索引.md)

@@ -1,0 +1,9 @@
+project_id,project_name,version,assessment_date,rater,dimension,dimension_name,score,evidence,issue,revision_action,notes
+,,,,,D1,数据与事实可靠性,,,,,
+,,,,,D2,数据逻辑与结构,,,,,
+,,,,,D3,信息框架与层级,,,,,
+,,,,,D4,叙事与阅读路径,,,,,
+,,,,,D5,视觉编码准确性,,,,,
+,,,,,D6,视觉组织与美学一致性,,,,,
+,,,,,D7,可读性与受众适配,,,,,
+,,,,,D8,完整性与交付规范,,,,,
