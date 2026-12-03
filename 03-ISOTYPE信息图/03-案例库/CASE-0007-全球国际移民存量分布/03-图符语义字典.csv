@@ -1,0 +1,4 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+GLY-01,国际移民人口,migrant-person,人口符号,统一正面站立人物剪影,去除服饰年龄等无关细节,单个人形代表固定人口单位,深蓝；人口符号
+GLY-02,目的地国家/地区,destination,地理标记,地图区域与目的地标签,不以国旗颜色暗示人口数量,地图区域+目的地标签,橙色描边；方向识别
+GLY-03,来源地国家/地区,origin,地理标记,来源地标签与区域定位,避免未经数据支持的路径线,区域标签+来源地注记,青绿色描边；来源区分
