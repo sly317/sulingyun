@@ -1,0 +1,7 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+GLY-01,煤电,coal,能源类别,发电厂与煤块组合剪影,去除烟雾纹理与设备细节,发电厂基形+煤块识别元素,深灰；类别色
+GLY-02,天然气发电,gas,能源类别,燃气火焰与发电设施组合,去除渐变火焰和复杂管线,发电设施基形+火焰标记,橙色；类别色
+GLY-03,水电,hydro,能源类别,水坝与水流轮廓,去除水面反光与地形细节,坝体基形+水流符号,蓝色；类别色
+GLY-04,风电,wind,能源类别,风机三叶片轮廓,统一叶片角度与塔杆比例,塔杆+三叶片,青绿色；类别色
+GLY-05,太阳能,solar,能源类别,太阳与光伏板轮廓,去除光照渐变和板面纹理,太阳圆形+倾斜板面,黄色；类别色
+GLY-06,核电,nuclear,能源类别,冷却塔与原子符号,不以危险警示图形替代能源类别,冷却塔基形+原子标记,紫色；类别色
