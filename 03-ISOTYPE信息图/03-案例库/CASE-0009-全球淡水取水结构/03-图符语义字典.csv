@@ -1,0 +1,5 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+GLY-01,农业取水,agriculture-water,部门图符,水滴+作物或灌溉沟渠,去除复杂田地纹理,水滴基形+作物标记,绿色；部门类别
+GLY-02,工业取水,industry-water,部门图符,水滴+工厂轮廓,去除烟囱烟雾装饰,水滴基形+工厂标记,灰色；部门类别
+GLY-03,市政取水,municipal-water,部门图符,水滴+房屋或水龙头,不将污水处理量混入取水量,水滴基形+城市供水标记,蓝色；部门类别
+GLY-04,取水总量,total-withdrawal,统计单位,单一标准水滴,不改变图符大小表达数值,重复同尺寸水滴表示数量,深蓝；总量面板
