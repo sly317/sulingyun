@@ -1,10 +1,10 @@
-# 03-统计图形分析
+# 04-统计图形分析
 
-> 状态：研究目录已建立，**尚未启动正式统计图形分析**。创建日期：2026-11-23。
+> 状态：统计图形方法框架已建立；**基于02案例库开展的逐图实证分析仍待继续**。创建日期：2026-11-23。
 
 本文件夹用于研究**信息图形案例中的基础数据结构与统计图形之间的关系**，与 [01-信息图形数据逻辑](../01-信息图形数据逻辑/) 和 [02-信息图形类型案例](../02-信息图形类型案例/README.md) 关联使用。
 
-## 研究范围（仅登记，待后续指令开展）
+## 研究范围
 
 - **数据结构**：观察单位、数据字段、变量类型、表格粒度、数据间关系；坚持一行一个观察记录、一列一个变量、每个单元格一个原子值。
 - **统计图形**：从实际案例识别所采用的统计图形类型，分析适用的数据关系、映射条件与计算方式。
@@ -17,13 +17,11 @@
 - [RAWGraphs 应用仓库](https://github.com/rawgraphs/rawgraphs-app)
 - [应用 README](https://github.com/rawgraphs/rawgraphs-app/blob/master/README.md)：说明RAWGraphs以表格数据（包括CSV、电子表格等）为输入，支持生成SVG矢量可视化。
 - [图形注册文件 src/charts.js](https://github.com/rawgraphs/rawgraphs-app/blob/master/src/charts.js)：查看应用引用和注册的图形清单。
-- [依赖说明 package.json](https://github.com/rawgraphs/rawgraphs-app/blob/master/package.json)：应用依赖 @rawgraphs/rawgraphs-charts、@rawgraphs/rawgraphs-core 等包。**图形算法与字段映射细节需要进一步阅读对应包的实现**。
+- [依赖说明 package.json](https://github.com/rawgraphs/rawgraphs-app/blob/master/package.json)：应用依赖 @rawgraphs/rawgraphs-charts、@rawgraphs/rawgraphs-core 等包。图形算法与字段映射细节需要进一步阅读对应包的实现。
 
 ## 当前研究状态
 
-已对以上README、图形注册文件和依赖配置进行**初步阅读**。本次按要求只建立目录与用途说明，不新增具体图表方法、数据集、图片或统计结论，也不修改01、02的内容。
-
-后续收到明确分析指令后，再逐项检查图形的数据字段要求、统计计算与视觉映射，并记录代码依据、适用前提、可验证案例及错误使用的风险。
+已建立统计图形分析说明、数据模型与编码机制、图形选型映射和实战变体框架。上述文档属于方法层面的研究规范；仍需逐一对照02中的实际案例，核实图表的数据字段要求、统计计算与视觉映射，并记录代码依据、适用前提、可验证案例及错误使用风险。
 
 ## 本次补充的研究文档
 
