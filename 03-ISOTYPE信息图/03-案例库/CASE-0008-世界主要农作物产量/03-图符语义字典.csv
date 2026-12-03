@@ -1,0 +1,6 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+GLY-01,稻米,rice,谷物,稻穗与稻粒简化侧视轮廓,去除叶脉与稻粒纹理,穗轴+稻粒,金黄色；作物类别
+GLY-02,小麦,wheat,谷物,麦穗与芒的简化轮廓,减少细碎麦芒,穗轴+对称麦粒,浅金色；作物类别
+GLY-03,玉米,maize,谷物,玉米棒与苞叶轮廓,去除颗粒阴影,椭圆玉米棒+苞叶,黄色；作物类别
+GLY-04,大豆,soybean,油料作物,豆荚与豆粒轮廓,省略表面纹理,豆荚+豆粒,绿色；作物类别
+GLY-05,马铃薯,potato,根茎作物,块茎轮廓与芽眼,芽眼数量不承担定量含义,块茎剪影+芽眼,土黄色；作物类别
