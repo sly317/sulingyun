@@ -1,0 +1,5 @@
+glyph_id,concept_zh,concept_en,visual_category,key_silhouette_features,omitted_details,composition_formula,color_semantic
+GLY-01,铁路网络长度,rail-network,基础设施,统一侧视列车车头剪影,去除透视车厢细节,列车车头作为固定长度单位,深蓝；数量图符
+GLY-02,铁路线路,rail-line,线路符号,单线轨道与枕木,简化枕木数量,两条平行轨+短枕木,灰色；结构说明
+GLY-03,客运,passenger,业务类别,车厢与乘客人形,乘客人形不代表线路长度,列车车厢+人形标识,绿色；类别标识
+GLY-04,货运,freight,业务类别,货运车厢与箱体,箱体数量不作为网络长度单位,货车车厢+货箱标识,橙色；类别标识
