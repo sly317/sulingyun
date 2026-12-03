@@ -1,0 +1,2 @@
+record_id,period,category_or_region,measure,value,unit,symbol_unit,source_record,source_page,transcription_status,notes
+HIS-001,,,,,,,"https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~325202~90094156%3AKraftwagenbestand-der-Erde---Motor-","《Gesellschaft und Wirtschaft》图版第56号／馆藏目录号 14080.059",待原图及原始统计来源逐项核录,"每枚汽车图符代表 2,500,000 辆机动车；当前CSV是可追溯的数据录入表，不把肉眼估算的图符数量冒充原始统计值；应按原版图版及原书来源附录逐项核录。"
