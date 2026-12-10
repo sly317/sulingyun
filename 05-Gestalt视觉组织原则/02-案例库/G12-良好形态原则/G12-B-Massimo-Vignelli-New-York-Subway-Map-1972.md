@@ -26,9 +26,8 @@
 
 ## 来源
 
-- Museum of Modern Art（MoMA）馆藏资料：https://www.moma.org/
-- New York Transit Museum：Vignelli Map at 50：https://www.nytransitmuseum.org/
-- Massimo Vignelli / Unimark International，1972 年纽约地铁图相关档案。
+- Museum of Modern Art（MoMA）：[New York Subway Map, 1970–1972](https://www.moma.org/collection/works/89300)。馆藏记录列出 Massimo Vignelli、Joan Charysyn、Bob Noorda 与 Unimark International。
+- New York Transit Museum：[Towards a Better Way: The “Vignelli” Map at 50](https://www.nytransitmuseum.org/vignelli/)。记载该图于 1972 年 8 月推出，并于 1979 年被更强调地理关系的地图取代。
 
 ## 归档说明
 
