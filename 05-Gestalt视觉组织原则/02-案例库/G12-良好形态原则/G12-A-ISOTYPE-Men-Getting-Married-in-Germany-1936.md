@@ -26,8 +26,8 @@
 ## 来源
 
 - Otto Neurath, *International Picture Language*, 1936，Picture 27。
-- *Isotype Revisited*：https://doi.org/10.XXXX/isotype-revisited
-- ISOTYPE 相关研究资料：请以原始出版物及学术馆藏记录核对具体版本。
+- Otto Neurath, *International Picture Language* (London: Kegan Paul, 1936), p. 77, Picture 27：[原书数字化版本](https://nordisk.pp.ru/on-line/files/%2Bblog/04C76FA2-B66A-4601-BAB0-B6F2319B2C3E/Internationa_Picture_Language._Otto_Neurath.pdf)。
+- Murray Dick, *The Infographic: A History of Data Graphics in News and Communications* (MIT Press, 2020)，对该图的图符结构与 ISOTYPE 规则有相关讨论。
 
 ## 归档说明
 
