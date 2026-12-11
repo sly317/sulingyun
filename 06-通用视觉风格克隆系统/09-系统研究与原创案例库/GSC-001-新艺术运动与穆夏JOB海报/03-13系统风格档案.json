@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "GSC-001",
+  "profile_name": "Mucha｜JOB poster (1896)",
+  "profile_version": "1.0.0",
+  "source_materials": [{"source_id":"REF-001","file_or_url":"https://www.muchafoundation.org/en/gallery/browse-works/object/44","reference_role":"style_reference","access_status":"verified","notes":"馆藏/基金会公开作品记录；图像权利以来源页面为准。"}],
+  "scope_limit": "单件作品研究样本，不直接推广为整个艺术运动/流派的统一风格。",
+  "core_style_dna": {"identity_statement":"有机曲线连接主体、文字与纹样；几何边框与柔性人物对照；平面彩色石版印刷","recognition_features":["人物、长发曲线、烟雾、品牌字母与边框融合"],"feature_relationships":["有机曲线连接主体、文字与纹样；几何边框与柔性人物对照；平面彩色石版印刷"],"must_preserve":["有机曲线连接主体、文字与纹样；几何边框与柔性人物对照；平面彩色石版印刷"],"can_change":["新主题主体","主题文案","在保持核心关系前提下调整色彩和比例"],"boundary_conditions":["跨作品推广需新增样本。"]},
+  "control_systems": {
+    "A1_style_identity":{"status":"active","observations":["人物、长发曲线、烟雾、品牌字母与边框融合"],"rules":["有机曲线连接主体、文字与纹样；几何边框与柔性人物对照；平面彩色石版印刷"]},
+    "B1_color":{"status":"active","observations":["受控复古印刷色域"],"rules":["保持主色域关系，不凭低清图臆造色值。"]},
+    "B2_lighting":{"status":"active","observations":["平面印刷为主"],"rules":["不擅自引入与原作媒介逻辑冲突的摄影式光影。"]},
+    "B3_space_composition":{"status":"active","observations":["压缩中心式空间"],"rules":["保留原作核心空间组织关系。"]},
+    "B4_scale":{"status":"active","observations":["人物、长发曲线、烟雾、品牌字母与边框融合"],"rules":["迁移时保留主体与辅助元素的相对尺度逻辑。"]},
+    "C1_painting_language":{"status":"active","observations":["有机曲线连接主体、文字与纹样；几何边框与柔性人物对照；平面彩色石版印刷"],"rules":["保留媒介对应的形体概括和线条语言。"]},
+    "C2_edge_hierarchy":{"status":"active","observations":["主体轮廓与细节边缘具有层级"],"rules":["主体边缘清楚，次要细节不得削弱识别。"]},
+    "C3_finish_control":{"status":"active","observations":["主体丰富、背景有节制"],"rules":["区分重点细节与概括区域。"]},
+    "C4_material_texture":{"status":"active","observations":["印刷媒介与纸面质感"],"rules":["保留印刷媒介感，避免摄影质感替代。"]},
+    "D1_subject_design":{"status":"active","observations":["中华茶文化海报"],"rules":["新主题替换原作内容对象，保留结构角色。"]},
+    "E1_information_density":{"status":"active","observations":["主体丰富、背景有节制"],"rules":["高密度区域与留白区域形成节奏。"]},
+    "E2_visual_anchor":{"status":"active","observations":["核心主体与次级视觉锚点"],"rules":["保留第一视觉锚点和次级观看路径。"]},
+    "E3_visual_tension":{"status":"active","observations":["有机曲线连接主体、文字与纹样；几何边框与柔性人物对照；平面彩色石版印刷"],"rules":["保留构成主要张力的对照关系。"]}
+  },
+  "consistency_anchors":{"line_quality":"连续有机曲线","color_palette":"受控复古印刷色域","light_logic":"平面印刷为主","space_treatment":"压缩中心式空间","detail_density":"主体丰富、背景有节制"},
+  "evidence_ledger":[{"claim":"作品基础信息","evidence_type":"observation","source":"https://www.muchafoundation.org/en/gallery/browse-works/object/44"},{"claim":"风格基因与迁移规则","evidence_type":"inference","source":"同目录02-视觉风格分析报告"}],
+  "status":"draft",
+  "generation_status":"not_generated",
+  "created_at":"2026-12-11",
+  "change_log":[{"version":"1.0.0","date":"2026-12-11","change":"建立初始研究档案；未完成生成验证。"}]
+}
