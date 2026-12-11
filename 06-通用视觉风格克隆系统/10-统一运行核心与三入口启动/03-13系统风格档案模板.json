@@ -9,7 +9,7 @@
       "source_id": "REF-001",
       "file_or_url": "",
       "reference_role": "style_reference",
-      "access_status": "verified|unverified|unavailable",
+      "access_status": "unverified",
       "notes": ""
     }
   ],
@@ -24,7 +24,7 @@
     "speaker_identity": "",
     "audience": "",
     "intended_response": "",
-    "evidence_type": "observation|inference|user_requirement|design_choice"
+    "evidence_type": "inference"
   },
   "core_style_dna": {
     "identity_statement": "",
@@ -58,7 +58,7 @@
     "detail_density": ""
   },
   "evidence_ledger": [],
-  "status": "draft|reviewed|approved|deprecated",
+  "status": "draft",
   "created_at": "",
   "updated_at": "",
   "change_log": []
