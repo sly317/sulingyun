@@ -1,0 +1,229 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "STYLE-0000",
+  "profile_name": "待填写风格名称",
+  "profile_version": "0.1.0",
+  "status": "draft",
+  "metadata": {
+    "created_at": "",
+    "updated_at": "",
+    "author": "",
+    "language": "zh-CN",
+    "description": "",
+    "tags": []
+  },
+  "source": {
+    "reference_ids": [],
+    "analysis_report_paths": [],
+    "source_description": "",
+    "source_rights_note": ""
+  },
+  "analysis_policy": {
+    "evidence_types": [
+      "observation",
+      "inference",
+      "user_requirement",
+      "design_choice"
+    ],
+    "confidence_scale": "0_to_1",
+    "separate_observation_from_interpretation": true
+  },
+  "dimensions": {
+    "style_identity": {
+      "dimension_id": "A1",
+      "name": "风格本体",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "color_system": {
+      "dimension_id": "B1",
+      "name": "色彩系统",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "lighting_system": {
+      "dimension_id": "B2",
+      "name": "光线系统",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "spatial_composition": {
+      "dimension_id": "B3",
+      "name": "空间构图",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "scale_relationships": {
+      "dimension_id": "B4",
+      "name": "尺度关系",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "rendering_language": {
+      "dimension_id": "C1",
+      "name": "表现语言",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "edge_characteristics": {
+      "dimension_id": "C2",
+      "name": "边缘特征",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "finish_quality": {
+      "dimension_id": "C3",
+      "name": "完成度",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "material_texture": {
+      "dimension_id": "C4",
+      "name": "材质纹理",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "subject_design": {
+      "dimension_id": "D1",
+      "name": "主体设计",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "information_density": {
+      "dimension_id": "E1",
+      "name": "信息密度",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "visual_anchors": {
+      "dimension_id": "E2",
+      "name": "视觉锚点",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "visual_tension": {
+      "dimension_id": "E3",
+      "name": "视觉张力",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "layout_typography": {
+      "dimension_id": "F1",
+      "name": "版式与字体",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "symbols_geometry": {
+      "dimension_id": "F2",
+      "name": "符号与几何",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    },
+    "local_constraints": {
+      "dimension_id": "F3",
+      "name": "局部约束",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": ""
+    }
+  },
+  "style_rules": [],
+  "constraints": {
+    "must_preserve": [],
+    "must_avoid": [],
+    "modifiable": [],
+    "project_specific": []
+  },
+  "exclusions": [],
+  "change_log": [
+    {
+      "version": "0.1.0",
+      "date": "",
+      "change_type": "created",
+      "summary": "创建档案模板副本",
+      "changed_fields": [],
+      "reason": "",
+      "author": "",
+      "review_status": "draft"
+    }
+  ]
+}
