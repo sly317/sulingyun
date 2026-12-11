@@ -66,6 +66,6 @@
     "compiled_prompt": "",
     "semantic_consistency_checked": false
   },
-  "generation_status": "not_generated|generated|failed",
-  "review_status": "not_applicable|unreviewed|reviewed"
+  "generation_status": "not_generated",
+  "review_status": "not_applicable"
 }
