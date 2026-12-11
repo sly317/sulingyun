@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "experiment_id": "EXP-GSC001-T2",
+  "source_style_id": "GSC-001",
+  "migration_theme": "城市花卉节庆海报",
+  "test_goal": "验证装饰曲线与版式机制能否在不依赖人物主体的情况下迁移",
+  "required_subject": "floral still life",
+  "hard_constraints": [
+    "no people",
+    "no human figures",
+    "no faces",
+    "no portraits",
+    "no hands",
+    "no human silhouettes"
+  ],
+  "initial_drafts": {
+    "count": 3,
+    "outcome": "all_three_contained_female_figures",
+    "status": "rejected_for_test_condition",
+    "scoring": "not_scored"
+  },
+  "failure_analysis": "生成结果持续回到女性人物中心构图，未满足无人物迁移约束。",
+  "corrective_prompt_status": "prepared",
+  "corrective_generation_status": "not_executed_due_to_image_generation_quota_limit",
+  "experiment_status": "failed_initial_constraint_test_pending_regeneration",
+  "github_images_committed": false,
+  "next_actions": [
+    "在图像生成额度恢复后执行无人物花卉静物Prompt",
+    "确认无人物后再检查五个风格锚点",
+    "由用户审核后决定是否形成正式版本"
+  ]
+}
