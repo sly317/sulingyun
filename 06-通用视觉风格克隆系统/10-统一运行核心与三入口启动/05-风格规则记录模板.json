@@ -1,0 +1,20 @@
+{
+  "rule_id": "RULE-XXX",
+  "system_id": "A1",
+  "rule_name": "",
+  "requirement_type": "style|content|presentation",
+  "change_property": "core|project_locked|conditional|free",
+  "execution_level": "must|should|may",
+  "source_type": "observation|inference|user_requirement|design_choice",
+  "source_ref": "",
+  "condition": "",
+  "target_object_or_region": "",
+  "visual_method": "",
+  "relationship": "",
+  "purpose": "",
+  "requires": [],
+  "excludes": [],
+  "allowed_changes": [],
+  "verification_method": "",
+  "status": "active|inactive|pending"
+}
