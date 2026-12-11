@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "STYLE-DEMO-001",
+  "profile_name": "示例：清晰层级的编辑式信息视觉风格",
+  "profile_version": "1.0.0",
+  "status": "draft",
+  "metadata": {
+    "created_at": "2026-12-11",
+    "updated_at": "2026-12-11",
+    "author": "示例数据",
+    "language": "zh-CN",
+    "description": "仅用于演示档案字段如何填写，不对应任何已审核的真实参考图。",
+    "tags": ["示例", "编辑式", "信息层级"]
+  },
+  "source": {
+    "reference_ids": [],
+    "analysis_report_paths": [],
+    "source_description": "虚构的教学示例，无外部参考样本。",
+    "source_rights_note": "非真实案例，不可作为已验证风格依据。"
+  },
+  "analysis_policy": {
+    "evidence_types": ["observation", "inference", "user_requirement", "design_choice"],
+    "confidence_scale": "0_to_1",
+    "separate_observation_from_interpretation": true
+  },
+  "dimensions": {
+    "style_identity": {
+      "dimension_id": "A1",
+      "name": "风格本体",
+      "status": "inferred",
+      "observation": "示例设定：画面以编辑式信息组织为主。",
+      "interpretation": "可理解为强调阅读顺序和信息层级的视觉表达。",
+      "attributes": {"style_family": "editorial_information_design", "tone": ["清晰", "理性"]},
+      "evidence": [{"evidence_id": "DEMO-E01", "location": "虚构示例设定", "note": "非真实图像证据", "source_type": "inference"}],
+      "confidence": 0.3,
+      "transfer_guidance": "迁移时优先保留清晰的信息层级，具体视觉语言需由真实样本验证。"
+    },
+    "color_system": {
+      "dimension_id": "B1",
+      "name": "色彩系统",
+      "status": "inferred",
+      "observation": "示例设定：使用中性背景、深色正文和单一强调色。",
+      "interpretation": "通过有限色彩建立信息优先级。",
+      "attributes": {
+        "palette": [
+          {"role": "background", "hex": "#F5F3EE", "usage": "大面积背景"},
+          {"role": "primary", "hex": "#20242A", "usage": "主要文字与结构"},
+          {"role": "accent", "hex": "#D65A45", "usage": "重点信息强调"}
+        ],
+        "temperature": "neutral",
+        "contrast": "high"
+      },
+      "evidence": [],
+      "confidence": 0.25,
+      "transfer_guidance": "新主题可替换强调色，但应维持背景、正文与强调色的角色分工。"
+    },
+    "lighting_system": {
+      "dimension_id": "B2",
+      "name": "光线系统",
+      "status": "not_applicable",
+      "observation": "该示例以平面信息设计为假设，不涉及可判断的场景光线。",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "若后续引入摄影或三维对象，应重新分析光线。"
+    },
+    "spatial_composition": {
+      "dimension_id": "B3",
+      "name": "空间构图",
+      "status": "inferred",
+      "observation": "示例设定：采用模块化分区和明确对齐关系。",
+      "interpretation": "网格有助于形成稳定的阅读路径。",
+      "attributes": {"composition_type": "modular_grid", "negative_space": "moderate", "depth_layers": ["背景", "内容模块", "强调信息"]},
+      "evidence": [],
+      "confidence": 0.25,
+      "transfer_guidance": "保留模块化组织逻辑，依据新主题的信息量调整模块数量和留白。"
+    },
+    "scale_relationships": {
+      "dimension_id": "B4",
+      "name": "尺度关系",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "取得实际样本后再定义标题、正文和图形之间的比例。"
+    },
+    "rendering_language": {
+      "dimension_id": "C1",
+      "name": "表现语言",
+      "status": "inferred",
+      "observation": "示例设定：以平面图形和文字排版表达信息。",
+      "interpretation": "避免不必要的材质模拟，突出信息可读性。",
+      "attributes": {"rendering_mode": "flat_graphic"},
+      "evidence": [],
+      "confidence": 0.25,
+      "transfer_guidance": "保持图形语言统一，按主题需要决定是否增加插画或摄影元素。"
+    },
+    "edge_characteristics": {
+      "dimension_id": "C2",
+      "name": "边缘特征",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "待真实样本确认线条粗细、边缘锐度和轮廓处理。"
+    },
+    "finish_quality": {
+      "dimension_id": "C3",
+      "name": "完成度",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "待真实样本确认细节精度和整体完成度。"
+    },
+    "material_texture": {
+      "dimension_id": "C4",
+      "name": "材质纹理",
+      "status": "not_applicable",
+      "observation": "示例假设不使用明显材质纹理。",
+      "interpretation": "",
+      "attributes": {"texture_level": "minimal"},
+      "evidence": [],
+      "confidence": 0.2,
+      "transfer_guidance": "如需增加纸张或印刷质感，应作为独立设计选择记录。"
+    },
+    "subject_design": {
+      "dimension_id": "D1",
+      "name": "主体设计",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "根据实际主题主体重新建立形态与识别特征。"
+    },
+    "information_density": {
+      "dimension_id": "E1",
+      "name": "信息密度",
+      "status": "inferred",
+      "observation": "示例设定：信息分组明确，单个模块避免过度拥挤。",
+      "interpretation": "通过分区控制阅读负担。",
+      "attributes": {"density": "moderate", "grouping": "modular"},
+      "evidence": [],
+      "confidence": 0.25,
+      "transfer_guidance": "根据新主题内容量调整密度，不机械复制模块数量。"
+    },
+    "visual_anchors": {
+      "dimension_id": "E2",
+      "name": "视觉锚点",
+      "status": "inferred",
+      "observation": "示例设定：标题、关键数字或强调色模块承担主要视觉锚点。",
+      "interpretation": "锚点帮助读者快速定位主题和重点。",
+      "attributes": {"primary_anchor": "headline_or_key_figure", "secondary_anchors": ["accent_modules"]},
+      "evidence": [],
+      "confidence": 0.25,
+      "transfer_guidance": "依据主题最重要的信息重新确定锚点。"
+    },
+    "visual_tension": {
+      "dimension_id": "E3",
+      "name": "视觉张力",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "待实际样本确认对比、方向性和节奏关系。"
+    },
+    "layout_typography": {
+      "dimension_id": "F1",
+      "name": "版式与字体",
+      "status": "inferred",
+      "observation": "示例设定：标题、分组标题、正文和注释形成层级。",
+      "interpretation": "字体层级承担信息导航功能。",
+      "attributes": {"hierarchy": ["标题", "分组标题", "正文", "注释"], "alignment": "grid_aligned"},
+      "evidence": [],
+      "confidence": 0.25,
+      "transfer_guidance": "迁移时保留层级关系，字体选择需考虑目标语言和实际阅读尺寸。"
+    },
+    "symbols_geometry": {
+      "dimension_id": "F2",
+      "name": "符号与几何",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "待实际样本确认图标、符号和几何母题。"
+    },
+    "local_constraints": {
+      "dimension_id": "F3",
+      "name": "局部约束",
+      "status": "insufficient_evidence",
+      "observation": "",
+      "interpretation": "",
+      "attributes": {},
+      "evidence": [],
+      "confidence": 0,
+      "transfer_guidance": "对新项目的文字、标识或关键局部约束，应在项目启动时单独登记。"
+    }
+  },
+  "style_rules": [
+    {
+      "rule_id": "R-C-001",
+      "category": "core",
+      "priority": 4,
+      "title": "保持信息层级清晰",
+      "instruction": "使标题、分组标题、正文和注释之间具有可辨识的层级差异。",
+      "rationale": "层级关系有助于建立阅读顺序。",
+      "applies_when": [],
+      "exceptions": [],
+      "source_dimensions": ["A1", "F1", "E1"],
+      "evidence_refs": ["DEMO-E01"],
+      "source_type": "inference",
+      "confidence": 0.3,
+      "enabled": true
+    }
+  ],
+  "constraints": {
+    "must_preserve": ["信息层级关系"],
+    "must_avoid": ["未经验证地把示例假设当作真实风格事实"],
+    "modifiable": ["强调色", "模块数量", "主题图形内容"],
+    "project_specific": []
+  },
+  "exclusions": [
+    "本文件为虚构示例，不是参考样本分析结果。",
+    "示例颜色值仅用于说明字段格式，不构成固定配色规范。"
+  ],
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-11",
+      "change_type": "created",
+      "summary": "创建用于说明字段填写方式的示例档案。",
+      "changed_fields": ["*"],
+      "reason": "演示标准 JSON 档案结构。",
+      "author": "示例数据",
+      "review_status": "draft"
+    }
+  ]
+}
