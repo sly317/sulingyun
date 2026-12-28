@@ -1,0 +1,12 @@
+﻿record_id,报告页码,原指标（中文释义）,表列,已发布百分比,单位,source_url
+MH01,12,严重心理困扰筛查,Cis Women,20.7,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=14
+MH02,12,孤独感筛查阳性,Cis Women,49.1,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=14
+AC01,6,压力,Cis Women,41.5,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=8
+AC02,6,焦虑,Cis Women,35.2,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=8
+AC03,6,睡眠困难,Cis Women,23.9,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=8
+AC04,6,抑郁,Cis Women,22.8,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=8
+SC01,3,有校园归属感,Cis Women,68.0,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=5
+SC02,3,能公开讨论健康与福祉,Cis Women,60.5,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=5
+SC03,3,学校重视学生健康,Cis Women,50.8,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=5
+SC04,3,校园成员互相关照,Cis Women,50.7,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=5
+SV01,4,曾接受心理健康服务,Cis Women,36.5,%,https://www.acha.org/wp-content/uploads/NCHA-IIIb_SPRING_2024_UNDERGRADUATE_REFERENCE_GROUP_EXECUTIVE_SUMMARY.pdf#page=6
