@@ -1,2 +1,6 @@
-node_id,place_name,longitude,latitude,date,sequence,event_note,source
-N001,,,,,1,原作路线节点；具体位置与日期待从可核验来源补录,SCMP作品页
+"node_id","place_name","longitude","latitude","date","sequence","event_note","source"
+"N001","西双版纳傣族自治州","","","","1","报道所述象群原栖息区域；出发日期未核实","https://www.ecns.cn/news/2021-07-06/detail-ihanwqfr7911423.shtml"
+"N002","昆明市","","","2021-06-02","2","抵达昆明","https://www.ecns.cn/news/2021-07-06/detail-ihanwqfr7911423.shtml"
+"N003","玉溪市峨山县","","","2021-06-17","3","进入峨山县","https://www.ecns.cn/news/2021-07-06/detail-ihanwqfr7911423.shtml"
+"N004","玉溪市峨山县","","","2021-06-22","4","再次进入峨山县；不是连续轨迹数据","https://www.ecns.cn/news/2021-06-23/detail-ihannatq0281147.shtml"
+"N005","玉溪市新平县","","","2021-07-05","5","由峨山进入新平县；属于后续报道节点","https://www.ecns.cn/news/2021-07-06/detail-ihanwqfr7911423.shtml"

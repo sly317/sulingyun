@@ -1,2 +1,7 @@
-term_id,term,frequency,weight,group,corpus_id,source,processing_note
-T001,,,,,公开项目词项；未取得完整公开词表，不补造词频,作者项目页
+"record_id","record_type","field","value","unit","source","note"
+"M001","公开元数据","筛选词项总数","15","个","https://www.scmp.com/lifestyle/arts-culture/article/3231740/coffee-meets-bagel-dating-app-chat-turned-prize-winning-digital-art-hong-kong-based-artist-reflects","不表示单词频率"
+"M002","公开元数据","语料来源","一对伴侣在交友应用上的对话","","https://www.nataliewong.work/work/algorithm-actually","不归档私人聊天"
+"M003","公开元数据","形式","三维动态文字作品","","https://www.nataliewong.work/work/algorithm-actually","无确定的定量字号映射"
+"M004","公开元数据","获奖年份","2023","年","https://www.nataliewong.work/work/algorithm-actually","作者项目页"
+"M005","缺失字段","逐词词项清单","","","https://www.nataliewong.work/work/algorithm-actually","未取得完整公开词表"
+"M006","缺失字段","逐词词频及视觉权重","","","https://www.nataliewong.work/work/algorithm-actually","未取得原始数据；留空"

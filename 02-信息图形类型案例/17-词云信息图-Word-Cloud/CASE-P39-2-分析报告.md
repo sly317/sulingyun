@@ -41,3 +41,18 @@
 - 论文图示入口：[ResearchGate](https://www.researchgate.net/publication/38015440_Participatory_Visualization_with_Wordle)
 - 参考案例仓库：[2580704494/lyj](https://github.com/2580704494/lyj)
 - 数据边界：当前没有作者原始逐词计数表，不在本库伪造词频。
+
+
+## 7. 独立语料统计（2026-12-29）
+
+图示作者上传的论文图注确认，Figure 2 对照的是 Barack Obama 在 2008 年民主党全国代表大会演讲的 Wordle 与传统标签云。为避免虚构论文数据，本次根据 [American Presidency Project 公开演讲转录](https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-democratic-national-convention-denver)（2008-08-28，正文从开场致辞至结束祝词）单独统计词项，结果见 [基础数据 CSV](CASE-P39-2-基础数据.csv)。这不等于论文作者使用的原始文本版本、停用词过滤或字体参数。
+
+**统计口径**：统一小写；将弯引号归一为直引号；以正则 `[a-z]+(?:'[a-z]+)*` 提取英文词；不合并单复数或词形；剔除含撇号的词和以下自定义停用词。共提取 4667 个词次，过滤后保留 2116 个词次，按出现次数降序、同频按字母排序记录前 25 项，标准化频次 = 词频 / 2116（保留 6 位小数）。字号字段留空；如需生成新的教学词云，需另行明确映射规则。
+
+自定义停用词：
+
+```
+a an the and or but if then than as at by for from in into of on onto to up down out off over under with without about after before between through during until upon per is am are was were be been being have has had having do does did doing can could will would shall should may might must not no nor so too very just only also even still yet here there where when why how who whom whose what which that this these those it its i me my mine myself we us our ours ourselves you your yours yourself yourselves he him his himself she her hers herself they them their theirs themselves one ones all any some each every both either neither few many much most more less such other others same own again because while once now s t d m re ve ll don doesn didn won wouldn couldn shouldn isn aren wasn weren ain let
+```
+
+论文图示来源：[作者上传的 Figure 2 图注](https://www.researchgate.net/publication/38015440_Participatory_Visualization_with_Wordle)。

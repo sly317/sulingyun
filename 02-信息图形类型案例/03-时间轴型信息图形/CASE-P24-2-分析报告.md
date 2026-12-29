@@ -42,3 +42,10 @@
 - 作品页：[SCMP 作品页面](https://multimedia.scmp.com/culture/article/SCMP-printed-graphics-memory/lonelyGraphics/202411A354.html)
 - 参考案例仓库：[2580704494/lyj](https://github.com/2580704494/lyj)
 - 本报告依据公开图像进行视觉分析，不构成对完整产品年表的独立考证。
+
+
+## 7. 基础数据补录（2026-12-29）
+
+[基础数据 CSV](CASE-P24-2-基础数据.csv) 补录 Sony Interactive Entertainment 官方历史年表中的初代至 PS5 五个家用主机世代。统一采用产品首次商业发行年份，并附地区、日期和特征；PS4 首发在北美，不能误写为 2013 年日本首发。数据为独立核实的背景资料，非 SCMP 完整原图节点清单，不包含全部掌机、VR、改款或销量。按年间隔绘制时使用实际年份差。
+
+来源：[初代](https://www.playstation.com/ja-jp/playstation-history/1994-ps-one/)｜[PS2](https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/)｜[PS3](https://www.playstation.com/en-us/playstation-history/2007-ps3-ps-vita/)｜[PS4](https://www.playstation.com/en-us/playstation-history/2013-ps4-ps-vr/)｜[PS5](https://www.playstation.com/en-us/playstation-history/2020-ps5-ps-vr2/)。

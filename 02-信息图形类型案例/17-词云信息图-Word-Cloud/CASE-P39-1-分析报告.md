@@ -41,3 +41,8 @@
 - 报道：[SCMP 报道](https://www.scmp.com/lifestyle/arts-culture/article/3231740/coffee-meets-bagel-dating-app-chat-turned-prize-winning-digital-art-hong-kong-based-artist-reflects)
 - 参考案例仓库：[2580704494/lyj](https://github.com/2580704494/lyj)
 - 隐私边界：不采集、不还原、不公开私人聊天文本。
+
+
+## 7. 公开元数据补录（2026-12-29）
+
+[基础数据 CSV](CASE-P39-1-基础数据.csv) 改为公开元数据及缺失字段记录表：报道证实选取 15 个常见词项；作者项目页证实语料来自伴侣对话，形式为三维动态文字作品，获奖年份为 2023 年。原始逐词列表、频次和权重未取得，留空，不将 15 误作任何一个词的频率，不采集私人对话。该 CSV 是可核验的案例描述，不是可重绘原作的定量词频表。

@@ -1,2 +1,6 @@
-event_id,year,product_name,generation,category,feature_note,source
-E001,,,,,产品节点信息需逐项依据可靠来源核验,SCMP作品页
+"event_id","year","product_name","generation","category","feature_note","source"
+"E001","1994","PlayStation","1","家用主机","1994-12-03 日本发行","https://www.playstation.com/ja-jp/playstation-history/1994-ps-one/"
+"E002","2000","PlayStation 2","2","家用主机","2000-03-04 日本发行；DVD 游戏","https://www.playstation.com/en-us/playstation-history/2000-ps2-psp/"
+"E003","2006","PlayStation 3","3","家用主机","2006-11-11 日本发行；蓝光光盘游戏","https://www.playstation.com/en-us/playstation-history/2007-ps3-ps-vita/"
+"E004","2013","PlayStation 4","4","家用主机","2013-11-15 北美发行；分享功能","https://www.playstation.com/en-us/playstation-history/2013-ps4-ps-vr/"
+"E005","2020","PlayStation 5","5","家用主机","2020-11-12 首批市场发行；DualSense 手柄","https://www.playstation.com/en-us/playstation-history/2020-ps5-ps-vr2/"
