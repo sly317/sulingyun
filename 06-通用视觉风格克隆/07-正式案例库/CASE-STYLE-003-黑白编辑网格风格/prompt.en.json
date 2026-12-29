@@ -1,0 +1,23 @@
+{
+  "profile_id": "STYLE-003",
+  "language": "en",
+  "purpose": "English translation and structured record of the existing R01 task, not a new executed model call",
+  "prompt": "Create an original 1080 × 1320 vertical infographic for 2024 global major crop production. Use high contrast, a grid and large numerals; create new two-column data cards and proportional bars without duplicating reference people, words or layout. Use the project-selected palette #F4F2E9, #171918, #C9C5B8, #FFFFFF, #555650; the palette is not claimed to be sampled from an external reference. Use only verified public source values. Eight crops, common scale from 0 to 2,000 million tonnes; bar width = 458 × value / 2,000; display one decimal place. Do not copy the reference's specific text, art, characters, marks, composition, or personal information; do not fabricate values, misleading proportions, or decorative quantitative arrows. Deliver editable SVG and PNG.",
+  "palette": [
+    "#F4F2E9",
+    "#171918",
+    "#C9C5B8",
+    "#FFFFFF",
+    "#555650"
+  ],
+  "output": [
+    "SVG",
+    "PNG"
+  ],
+  "negative_constraints": [
+    "No invented data or misleading encodings",
+    "No copying specific reference content or layout",
+    "No invented model invocation or seed"
+  ],
+  "seed": null
+}

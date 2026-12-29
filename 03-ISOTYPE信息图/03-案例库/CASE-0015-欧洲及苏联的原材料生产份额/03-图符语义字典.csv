@@ -1,0 +1,4 @@
+﻿"symbol_id","semantic_category","shape","color_label","quantitative_unit","unit_name","evidence"
+"ISO-CASE-0015-G1","本国境内控制的生产","原材料轮廓","深红","10","世界产量百分比百分点","catalog_description"
+"ISO-CASE-0015-G2","境外受该国控制的生产","原材料轮廓","浅红","10","世界产量百分比百分点","catalog_description"
+"ISO-CASE-0015-G3","其他国家生产","原材料轮廓","灰","10","世界产量百分比百分点","catalog_description"

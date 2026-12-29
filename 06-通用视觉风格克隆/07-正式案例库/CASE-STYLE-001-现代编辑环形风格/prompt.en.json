@@ -1,0 +1,23 @@
+{
+  "profile_id": "STYLE-001",
+  "language": "en",
+  "purpose": "English translation and structured record of the existing R01 task, not a new executed model call",
+  "prompt": "Create an original 1080 × 1320 vertical infographic for Global freshwater withdrawal structure. Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme. Use the project-selected palette #F9F8F3, #193C65, #247FA6, #E69A50, #138F9A; the palette is not claimed to be sampled from an external reference. Use only verified public source values. Three shares: 69%, 19%, 12%; multiply each share by 360 degrees, total 100%. Do not copy the reference's specific text, art, characters, marks, composition, or personal information; do not fabricate values, misleading proportions, or decorative quantitative arrows. Deliver editable SVG and PNG.",
+  "palette": [
+    "#F9F8F3",
+    "#193C65",
+    "#247FA6",
+    "#E69A50",
+    "#138F9A"
+  ],
+  "output": [
+    "SVG",
+    "PNG"
+  ],
+  "negative_constraints": [
+    "No invented data or misleading encodings",
+    "No copying specific reference content or layout",
+    "No invented model invocation or seed"
+  ],
+  "seed": null
+}

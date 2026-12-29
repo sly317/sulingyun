@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.0",
+  "profile_id": "STYLE-001",
+  "source_profile": "03-风格档案.json",
+  "source_reference": "https://github.com/sly317/sulingyun/blob/5f4f05fe45e71ffb99c4cc962ca7b1be0701e7b7/99-%E4%BF%A1%E6%81%AF%E5%9B%BE%E5%BD%A2%E8%AE%BE%E8%AE%A1%E9%A1%B9%E7%9B%AE/P003-%E5%A5%B3%E6%80%A7%E8%BA%AB%E5%BF%83%E5%81%A5%E5%BA%B7/06-%E6%9C%80%E7%BB%88%E5%AE%8C%E6%88%90%E7%A8%BF/P003-%E5%A5%B3%E6%80%A7%E5%BF%83%E7%90%86%E5%8E%8B%E5%8A%9B%E4%B8%8E%E7%A4%BE%E4%BC%9A%E6%94%AF%E6%8C%81-%E7%BB%88%E7%A8%BF.png",
+  "profile_name": {
+    "zh": "现代编辑环形风格",
+    "en": "Modern editorial radial infographic"
+  },
+  "theme_en": "Global freshwater withdrawal structure",
+  "canvas": {
+    "width": 1080,
+    "height": 1320,
+    "unit": "px"
+  },
+  "palette": [
+    "#F9F8F3",
+    "#193C65",
+    "#247FA6",
+    "#E69A50",
+    "#138F9A"
+  ],
+  "palette_basis": "design_choice_from_existing_profile",
+  "dimensions": [
+    {
+      "key": "style_identity",
+      "dimension_id": "A1",
+      "name_zh": "风格本体",
+      "name_en": "style identity",
+      "observation_zh": "扁平编辑信息设计",
+      "observation_en": "Flat editorial infographic design",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "color_system",
+      "dimension_id": "B1",
+      "name_zh": "色彩系统",
+      "name_en": "color system",
+      "observation_zh": "暖白、深蓝、青蓝暖橙",
+      "observation_en": "Warm white, deep navy, teal-blue and warm orange",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "lighting_system",
+      "dimension_id": "B2",
+      "name_zh": "光线系统",
+      "name_en": "lighting system",
+      "observation_zh": "无写实光照",
+      "observation_en": "No realistic illumination",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "spatial_composition",
+      "dimension_id": "B3",
+      "name_zh": "空间构图",
+      "name_en": "spatial composition",
+      "observation_zh": "圆形中心、外围配合底部细节",
+      "observation_en": "Central circle with surrounding and bottom detail",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "scale_relationships",
+      "dimension_id": "B4",
+      "name_zh": "尺度关系",
+      "name_en": "scale relationships",
+      "observation_zh": "主圆与大数字层级",
+      "observation_en": "Primary circle and prominent numerals",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "rendering_language",
+      "dimension_id": "C1",
+      "name_zh": "表现语言",
+      "name_en": "rendering language",
+      "observation_zh": "矢量色块和细线",
+      "observation_en": "Vector blocks and thin lines",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "edge_characteristics",
+      "dimension_id": "C2",
+      "name_zh": "边缘特征",
+      "name_en": "edge characteristics",
+      "observation_zh": "硬边圆弧",
+      "observation_en": "Crisp circular edges",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "finish_quality",
+      "dimension_id": "C3",
+      "name_zh": "完成度",
+      "name_en": "finish quality",
+      "observation_zh": "数据密集但分区清晰",
+      "observation_en": "Dense data, clear sections",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "material_texture",
+      "dimension_id": "C4",
+      "name_zh": "材质纹理",
+      "name_en": "material texture",
+      "observation_zh": "轻量细网格",
+      "observation_en": "Light fine grid",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "subject_design",
+      "dimension_id": "D1",
+      "name_zh": "主体设计",
+      "name_en": "subject design",
+      "observation_zh": "抽象几何为主",
+      "observation_en": "Abstract geometry as primary subject",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "information_density",
+      "dimension_id": "E1",
+      "name_zh": "信息密度",
+      "name_en": "information density",
+      "observation_zh": "中心聚焦外围补充",
+      "observation_en": "Central focus with peripheral supporting information",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "visual_anchors",
+      "dimension_id": "E2",
+      "name_zh": "视觉锚点",
+      "name_en": "visual anchors",
+      "observation_zh": "圆形图形中心",
+      "observation_en": "Central circular figure",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "visual_tension",
+      "dimension_id": "E3",
+      "name_zh": "视觉张力",
+      "name_en": "visual tension",
+      "observation_zh": "环形放射节奏",
+      "observation_en": "Radial rhythm",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "layout_typography",
+      "dimension_id": "F1",
+      "name_zh": "版式与字体",
+      "name_en": "layout typography",
+      "observation_zh": "大标题、分区小标题与等宽数字",
+      "observation_en": "Large heading, section headings and tabular numerals",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "symbols_geometry",
+      "dimension_id": "F2",
+      "name_zh": "符号与几何",
+      "name_en": "symbols geometry",
+      "observation_zh": "同心环、图例块",
+      "observation_en": "Concentric rings and legend blocks",
+      "transfer_guidance_zh": "保留中心聚焦及暖白蓝橙配色；以三块独立标签配合比例环，而非沿用原展板的分区和主题。",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    },
+    {
+      "key": "local_constraints",
+      "dimension_id": "F3",
+      "name_zh": "局部约束",
+      "name_en": "local constraints",
+      "observation_zh": "参考图具有可观察的风格规律；迁移约束为本项目制作决策。",
+      "observation_en": "Reference appearance is observable; transfer constraints are project decisions.",
+      "transfer_guidance_zh": "保留蓝橙暖白、数据直标；具体内容与布局可换",
+      "transfer_guidance_en": "Retain central focus and warm-white/navy/orange/teal palette; use a proportional ring with three independent labels instead of reusing the reference layout or theme.",
+      "evidence_status": "translated_existing_profile_not_new_measurement"
+    }
+  ],
+  "stage": "R01",
+  "rendering": {
+    "method": "manual/programmatic SVG vector geometry with ChatGPT assistance; Inkscape PNG rendering",
+    "image_model_used": false,
+    "seed": null
+  },
+  "evaluation": "not a new execution; human final acceptance pending",
+  "prompts": {
+    "zh": "prompt.zh.json",
+    "en": "prompt.en.json"
+  }
+}
