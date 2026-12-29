@@ -4,7 +4,7 @@ Cape Observatory | Vintage screenprint travel poster · R01 · 资料已入正�
 
 | 历史参考样图 | R01 原创迁移成品 |
 |---|---|
-| ![参考图](参考样图.png) | ![原创成品](STYLE-006-R01-主题迁移.png) |
+| ![参考图](See-America-Visit-the-National-Parks-局部预览.png) | ![原创成品](STYLE-006-R01-主题迁移.png) |
 | Harry Herzog《See America. Visit the national parks》，1936—1940 | 海角观星站，1024×1536 PNG |
 
 ## 案例证据链
@@ -19,3 +19,6 @@ Cape Observatory | Vintage screenprint travel poster · R01 · 资料已入正�
 新作深蓝大天空、奶油色圆顶、橙红悬崖与青色海面构成强对比，阶梯连通前景与建筑；整体为独立构图。和参考的柔和绿棕色相比，新图色彩饱和度更强，原海报上部标题被替换为留白，不是完整含字海报，后续可安排独立文字版及更克制配色。
 
 [返回正式案例库](../README.md)
+
+## 教师标准提交入口
+[风格母版（3版可复用主题槽提示词）](./风格母版.md) · [解析与迁移（去内容化黑名单、二问法、01–16字段）](./解析与迁移.md)。

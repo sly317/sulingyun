@@ -6,7 +6,7 @@
   "method": "text_only; source images were analyzed separately, not supplied to generation",
   "actual_prompt_path": "generation_prompt.txt",
   "reference_preview": {
-    "path": "参考样图.jpg",
+    "path": "大桥安宅骤雨-馆藏预览.jpg",
     "git_blob_sha": "ddc8bf8b14fe3df89695871801951406afaa04d1"
   },
   "output": {

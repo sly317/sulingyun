@@ -6,7 +6,7 @@
   "method": "text_only; source images were analyzed separately, not supplied to generation",
   "actual_prompt_path": "generation_prompt.txt",
   "reference_preview": {
-    "path": "参考样图.png",
+    "path": "See-America-Visit-the-National-Parks-局部预览.png",
     "git_blob_sha": "818ea2ea703db94c6311ef569144b8613783728d"
   },
   "output": {

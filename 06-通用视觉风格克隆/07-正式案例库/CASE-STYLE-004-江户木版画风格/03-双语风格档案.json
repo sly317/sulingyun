@@ -34,7 +34,7 @@
       "observation_en": "Muted rain-scene woodblock vocabulary",
       "transfer_guidance_zh": "保持大色面与线条的印刷感",
       "transfer_guidance_en": "Retain broad color planes and print-like linework",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "color_system",
@@ -45,7 +45,7 @@
       "observation_en": "Blue-green water, grey sky, warm bridge",
       "transfer_guidance_zh": "冷色主导，暖色灯光点缀",
       "transfer_guidance_en": "Cool dominant range with warm lantern accents",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "lighting_system",
@@ -56,7 +56,7 @@
       "observation_en": "Dark sky, bright bridge; flattened light",
       "transfer_guidance_zh": "用有限明暗而非真实光追",
       "transfer_guidance_en": "Use limited value steps, not photoreal lighting",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "spatial_composition",
@@ -67,7 +67,7 @@
       "observation_en": "Diagonal bridge against layered distant shore",
       "transfer_guidance_zh": "新场景以岸街和轨道斜向组织",
       "transfer_guidance_en": "Use diagonal street and tracks in the new scene",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "scale_relationships",
@@ -78,7 +78,7 @@
       "observation_en": "Large foreground bridge, tiny figures and shore",
       "transfer_guidance_zh": "保持近中远尺度递减",
       "transfer_guidance_en": "Maintain depth through descending scale",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "rendering_language",
@@ -89,7 +89,7 @@
       "observation_en": "Fine rain lines, clear ink contours and color planes",
       "transfer_guidance_zh": "细雨线贯穿，色面少量颗粒",
       "transfer_guidance_en": "Cross the scene with fine rain and subtle print grain",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "edge_characteristics",
@@ -100,7 +100,7 @@
       "observation_en": "Hard structural edges, softer distant shore",
       "transfer_guidance_zh": "前景硬边、远处低对比",
       "transfer_guidance_en": "Keep foreground edges crisp and background quiet",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "finish_quality",
@@ -111,7 +111,7 @@
       "observation_en": "Detailed bridge structure and rain lines",
       "transfer_guidance_zh": "集中细节在电车与灯笼",
       "transfer_guidance_en": "Focus detail on tram and lantern",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "material_texture",
@@ -122,7 +122,7 @@
       "observation_en": "Subtle printed-paper surface",
       "transfer_guidance_zh": "避免全图过重颗粒",
       "transfer_guidance_en": "Avoid oppressive grain",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "subject_design",
@@ -133,7 +133,7 @@
       "observation_en": "Pedestrians on bridge and boat",
       "transfer_guidance_zh": "替换为现代电车、伞、人行道",
       "transfer_guidance_en": "Replace with tram, umbrellas and canal street",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "information_density",
@@ -144,7 +144,7 @@
       "observation_en": "Open rain field, denser foreground",
       "transfer_guidance_zh": "留天空负空间，控制行人数量",
       "transfer_guidance_en": "Reserve sky and limit pedestrians",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "visual_anchors",
@@ -155,7 +155,7 @@
       "observation_en": "Bridge and ochre umbrellas form anchors",
       "transfer_guidance_zh": "以灯笼及电车作焦点",
       "transfer_guidance_en": "Make lantern and tram focal anchors",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "visual_tension",
@@ -166,7 +166,7 @@
       "observation_en": "Diagonal structure crosses vertical rain lines",
       "transfer_guidance_zh": "斜轨与雨幕形成张力",
       "transfer_guidance_en": "Contrast tracks with rain",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "layout_typography",
@@ -177,7 +177,7 @@
       "observation_en": "Portrait print with small cartouche",
       "transfer_guidance_zh": "竖幅，不复刻题签和印章",
       "transfer_guidance_en": "Portrait layout, omit cartouches and seals",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "symbols_geometry",
@@ -188,7 +188,7 @@
       "observation_en": "Repeated fine lines and geometric beams",
       "transfer_guidance_zh": "轨道与栏杆替代桥桁",
       "transfer_guidance_en": "Replace beams with track and railing repetition",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     },
     {
       "key": "local_constraints",
@@ -199,7 +199,7 @@
       "observation_en": "Original signatures and publishing marks",
       "transfer_guidance_zh": "禁止仿签名；不复刻桥位",
       "transfer_guidance_en": "No signatures or copied bridge geometry",
-      "evidence": "参考样图.jpg"
+      "evidence": "大桥安宅骤雨-馆藏预览.jpg"
     }
   ],
   "rules": {

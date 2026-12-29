@@ -4,7 +4,7 @@ Luna Herbarium | Arts and Crafts botanical repeat · R01 · 资料已入正式�
 
 | 历史参考样图 | R01 原创迁移成品 |
 |---|---|
-| ![参考图](参考样图.jpg) | ![原创成品](STYLE-005-R01-主题迁移.png) |
+| ![参考图](Strawberry-Thief-馆藏预览.jpg) | ![原创成品](STYLE-005-R01-主题迁移.png) |
 | William Morris设计《Strawberry Thief》，馆藏这一件约1936；原图案设计1883 | 月夜蝶谷，1254×1254 PNG |
 
 ## 案例证据链
@@ -19,3 +19,6 @@ Luna Herbarium | Arts and Crafts botanical repeat · R01 · 资料已入正式�
 新作有四个重复蛾形、大小月光花、细藤和蕨叶，深蓝负空间清楚；奶油花与绿蛾构成明度层级。相较原图，单元更大、叶簇更疏，奶油色占比更高；未做可无缝平铺实验，边缘连续只属视觉预期。
 
 [返回正式案例库](../README.md)
+
+## 教师标准提交入口
+[风格母版（3版可复用主题槽提示词）](./风格母版.md) · [解析与迁移（去内容化黑名单、二问法、01–16字段）](./解析与迁移.md)。

@@ -6,7 +6,7 @@
   "method": "text_only; source images were analyzed separately, not supplied to generation",
   "actual_prompt_path": "generation_prompt.txt",
   "reference_preview": {
-    "path": "参考样图.jpg",
+    "path": "Strawberry-Thief-馆藏预览.jpg",
     "git_blob_sha": "bd83e2db73bf02b52ac89676ebb92a063fda3f01"
   },
   "output": {

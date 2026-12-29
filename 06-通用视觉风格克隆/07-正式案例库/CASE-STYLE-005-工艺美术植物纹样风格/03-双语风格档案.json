@@ -34,7 +34,7 @@
       "observation_en": "Handcrafted flat textile ornament",
       "transfer_guidance_zh": "保持装饰而非透视场景",
       "transfer_guidance_en": "Maintain ornament, not a perspective scene",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "color_system",
@@ -45,7 +45,7 @@
       "observation_en": "Indigo ground, green foliage, orange-red flowers",
       "transfer_guidance_zh": "深靛底配草绿和暖金奶油",
       "transfer_guidance_en": "Deep indigo with sage, gold and cream",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "lighting_system",
@@ -56,7 +56,7 @@
       "observation_en": "No unified realistic lighting",
       "transfer_guidance_zh": "以色块区分形体",
       "transfer_guidance_en": "Define forms with flat colors",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "spatial_composition",
@@ -67,7 +67,7 @@
       "observation_en": "Interlocking birds, flowers and near-mirrored repeats",
       "transfer_guidance_zh": "以蛾、花、藤交替错位",
       "transfer_guidance_en": "Stagger moths, flowers and vines",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "scale_relationships",
@@ -78,7 +78,7 @@
       "observation_en": "Medium birds, large flowers, small fillers",
       "transfer_guidance_zh": "蛾为大单元，种荚小单元",
       "transfer_guidance_en": "Large moth modules, tiny seed pods",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "rendering_language",
@@ -89,7 +89,7 @@
       "observation_en": "Block-printed fields with fine details",
       "transfer_guidance_zh": "平涂与纤细叶脉",
       "transfer_guidance_en": "Flat fills with fine leaf veins",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "edge_characteristics",
@@ -100,7 +100,7 @@
       "observation_en": "Crisp leaves and continuous curves",
       "transfer_guidance_zh": "保证轮廓清晰和曲线连贯",
       "transfer_guidance_en": "Keep contours crisp and curves continuous",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "finish_quality",
@@ -111,7 +111,7 @@
       "observation_en": "Repeating flowers and leaves with internal detail",
       "transfer_guidance_zh": "细节集中于花瓣和翅脉",
       "transfer_guidance_en": "Concentrate detail on petals and wing veins",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "material_texture",
@@ -122,7 +122,7 @@
       "observation_en": "Dyed cloth and print texture",
       "transfer_guidance_zh": "轻纹理，不模拟折皱",
       "transfer_guidance_en": "Use subtle texture, no folds",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "subject_design",
@@ -133,7 +133,7 @@
       "observation_en": "Paired birds and strawberries",
       "transfer_guidance_zh": "改成月蛾、蕨类、月光花、种荚",
       "transfer_guidance_en": "Replace with luna moths, ferns, moonflowers and pods",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "information_density",
@@ -144,7 +144,7 @@
       "observation_en": "Dense continuous ornament with dark gaps",
       "transfer_guidance_zh": "保持均匀密度及可辨间隙",
       "transfer_guidance_en": "Keep even density and readable gaps",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "visual_anchors",
@@ -155,7 +155,7 @@
       "observation_en": "Paired birds and central flowers set rhythm",
       "transfer_guidance_zh": "以蛾和花的明度节律做锚",
       "transfer_guidance_en": "Use moth/flower value rhythm as anchors",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "visual_tension",
@@ -166,7 +166,7 @@
       "observation_en": "Mirrored order contrasts flowing tendrils",
       "transfer_guidance_zh": "对称骨架加曲线变化",
       "transfer_guidance_en": "Symmetric skeleton with curved variation",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "layout_typography",
@@ -177,7 +177,7 @@
       "observation_en": "All-over textile, no narrative heading",
       "transfer_guidance_zh": "方幅、无文字排版",
       "transfer_guidance_en": "Square swatch, without typography",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "symbols_geometry",
@@ -188,7 +188,7 @@
       "observation_en": "Leaves, petals and axes form repeated modules",
       "transfer_guidance_zh": "建立有差异的独立模体",
       "transfer_guidance_en": "Build distinctly new repeat motifs",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     },
     {
       "key": "local_constraints",
@@ -199,7 +199,7 @@
       "observation_en": "Specific birds and strawberries belong to reference",
       "transfer_guidance_zh": "不复制原单元、未测试无缝拼接",
       "transfer_guidance_en": "No copied tile; seamless edges untested",
-      "evidence": "参考样图.jpg"
+      "evidence": "Strawberry-Thief-馆藏预览.jpg"
     }
   ],
   "rules": {
