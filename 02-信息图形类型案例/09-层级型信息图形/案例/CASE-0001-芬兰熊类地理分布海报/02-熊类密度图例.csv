@@ -1,0 +1,5 @@
+id,lower,upper,unit,color_label,period_note,evidence
+1,0,2,bears per 1000 km²,turquoise,approximately around 2010,image legend
+2,2.1,4,bears per 1000 km²,gray-green,approximately around 2010,image legend
+3,4.1,6,bears per 1000 km²,muted pink,approximately around 2010,image legend
+4,6.1,,bears per 1000 km²,red,approximately around 2010,image legend; open upper bound

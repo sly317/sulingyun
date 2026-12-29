@@ -1,0 +1,11 @@
+building,height_label_m,city,year_label,evidence
+Zifeng Tower,450,Nanjing,2010,historical label
+Petronas Towers 1 & 2,452,Kuala Lumpur,1998,historical label
+John Hancock Center,457,Chicago,1969,historical label
+International Commerce Centre,484,Hong Kong,2010,historical label
+Shanghai World Financial Center,494,Shanghai,2008,historical label
+Taipei 101,508,Taipei,2004,historical label
+Willis Tower,527,Chicago,1974,historical label
+Makkah Royal Clock Tower Hotel,601,Mecca,2012,historical label
+Burj Khalifa,830,Dubai,2010,historical label
+Sky City,838,Changsha,2014,planned; not verified completed
