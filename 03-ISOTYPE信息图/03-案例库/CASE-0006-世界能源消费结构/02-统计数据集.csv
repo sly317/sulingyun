@@ -1,1 +1,9 @@
-record_id,country,iso3,year,energy_source,generation_twh,symbol_unit_twh,displayed_symbols,source_id
+record_id,category_zh,category_en,year,raw_value,raw_unit,display_value,display_unit,symbol_unit,displayed_symbols,whole_symbols,half_symbols,rounding_error_display_unit,source_url,evidence_status
+R01,煤炭,Coal,2024,10604,TWh,10604,TWh,1000,10.5,10,1,-104,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认
+R02,天然气,Gas,2024,6788,TWh,6788,TWh,1000,7,7,0,212,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认
+R03,水电,Hydro,2024,4416,TWh,4416,TWh,1000,4.5,4,1,84,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认
+R04,核电,Nuclear,2024,2768,TWh,2768,TWh,1000,3,3,0,232,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认
+R05,风电,Wind,2024,2494,TWh,2494,TWh,1000,2.5,2,1,6,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认
+R06,太阳能,Solar,2024,2131,TWh,2131,TWh,1000,2,2,0,-131,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认
+R07,其他化石能源,Other fossil,2024,857,TWh,857,TWh,1000,1,1,0,143,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认
+R08,其他可再生能源,Other renewables,2024,800,TWh,800,TWh,1000,1,1,0,200,https://ember-energy.org/app/uploads/2025/04/Report-Global-Electricity-Review-2025.pdf#page=62,公开汇总事实；程序复算；人工抽查待确认

@@ -1,1 +1,6 @@
-record_id,country,iso3,year,indicator,railway_line_length_km,symbol_unit_km,displayed_symbols,coverage_status,source_id
+record_id,category_zh,category_en,year,raw_value,raw_unit,display_value,display_unit,symbol_unit,displayed_symbols,whole_symbols,half_symbols,rounding_error_display_unit,source_url,evidence_status
+R01,中国,China,2021,109767,km,109767,km,10000,11,11,0,233,https://data.worldbank.org/indicator/IS.RRS.TOTL.KM?locations=CN,公开汇总事实；程序复算；人工抽查待确认
+R02,印度,India,2021,68103,km,68103,km,10000,7,7,0,1897,https://data.worldbank.org/indicator/IS.RRS.TOTL.KM?locations=IN,公开汇总事实；程序复算；人工抽查待确认
+R03,德国,Germany,2021,33401,km,33401,km,10000,3.5,3,1,1599,https://data.worldbank.org/indicator/IS.RRS.TOTL.KM?locations=DE,公开汇总事实；程序复算；人工抽查待确认
+R04,法国,France,2021,27716,km,27716,km,10000,3,3,0,2284,https://data.worldbank.org/indicator/IS.RRS.TOTL.KM?locations=FR,公开汇总事实；程序复算；人工抽查待确认
+R05,意大利,Italy,2021,17305,km,17305,km,10000,1.5,1,1,-2305,https://data.worldbank.org/indicator/IS.RRS.TOTL.KM?locations=IT,公开汇总事实；程序复算；人工抽查待确认

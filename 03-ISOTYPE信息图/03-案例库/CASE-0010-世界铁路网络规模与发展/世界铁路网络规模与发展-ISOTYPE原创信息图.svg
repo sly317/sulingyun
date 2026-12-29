@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1480" height="786" viewBox="0 0 1480 786"><title>铁路网络有多长？</title><defs><g id="glyph"><rect x="3" y="4" width="34" height="26" rx="6"/><path d="M9 31 L3 39 H9 L15 31 M25 31 L31 39 H37 L31 31"/><rect x="9" y="9" width="22" height="10" rx="2" fill="#F8F8F0"/><circle cx="12" cy="25" r="2" fill="#F8F8F0"/><circle cx="28" cy="25" r="2" fill="#F8F8F0"/></g><clipPath id="half"><rect x="0" y="0" width="20" height="40"/></clipPath></defs><rect width="1480" height="786" fill="#F0F2F3"/><rect width="1480" height="14" fill="#3E596F"/>
+<text x="54" y="64" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#B55E3B" text-anchor="start">ISOTYPE / 0010     RAIL NETWORK LENGTH</text>
+<text x="54" y="137" font-family="Noto Sans CJK SC, sans-serif" font-size="65" font-weight="900" fill="#243738" text-anchor="start">铁路网络有多长？</text>
+<text x="58" y="183" font-family="Noto Sans CJK SC, sans-serif" font-size="30" font-weight="500" fill="#B55E3B" text-anchor="start">2021 铁路线路里程 · 选取5个国家</text>
+<line x1="55" y1="207" x2="1425" y2="207" stroke="#B55E3B" stroke-width="2"/>
+<g transform="translate(59 218) scale(0.65)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<text x="91" y="242" font-family="Noto Sans CJK SC, sans-serif" font-size="22" font-weight="700" fill="#3E596F" text-anchor="start">每枚列车 ≈ 1万公里</text>
+<text x="1420" y="242" font-family="Noto Sans CJK SC, sans-serif" font-size="20" font-weight="500" fill="#526365" text-anchor="end">按最近半枚取整 · 原值直标</text>
+<rect x="45" y="267" width="1390" height="77" rx="8" fill="#B55E3B" opacity=".065"/>
+<text x="62" y="296" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#243738" text-anchor="start">中国</text>
+<text x="63" y="321" font-family="Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="#62706D" text-anchor="start">China</text>
+<text x="1417" y="307" font-family="Noto Sans CJK SC, sans-serif" font-size="35" font-weight="800" fill="#3E596F" text-anchor="end">109,767</text>
+<text x="1417" y="330" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#62706D" text-anchor="end">km</text>
+<g transform="translate(353 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(390 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(427 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(464 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(501 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(538 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(575 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(612 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(649 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(686 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(723 283) scale(0.85)" fill="#3E596F" color="#3E596F"><use href="#glyph" xlink:href="#glyph"/></g>
+<line x1="60" y1="347" x2="1420" y2="347" stroke="#B55E3B" opacity=".20"/>
+<text x="62" y="378" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#243738" text-anchor="start">印度</text>
+<text x="63" y="403" font-family="Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="#62706D" text-anchor="start">India</text>
+<text x="1417" y="389" font-family="Noto Sans CJK SC, sans-serif" font-size="35" font-weight="800" fill="#3E596F" text-anchor="end">68,103</text>
+<text x="1417" y="412" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#62706D" text-anchor="end">km</text>
+<g transform="translate(353 365) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(390 365) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(427 365) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(464 365) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(501 365) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(538 365) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(575 365) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<line x1="60" y1="429" x2="1420" y2="429" stroke="#B55E3B" opacity=".20"/>
+<rect x="45" y="431" width="1390" height="77" rx="8" fill="#B55E3B" opacity=".065"/>
+<text x="62" y="460" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#243738" text-anchor="start">德国</text>
+<text x="63" y="485" font-family="Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="#62706D" text-anchor="start">Germany</text>
+<text x="1417" y="471" font-family="Noto Sans CJK SC, sans-serif" font-size="35" font-weight="800" fill="#3E596F" text-anchor="end">33,401</text>
+<text x="1417" y="494" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#62706D" text-anchor="end">km</text>
+<g transform="translate(353 447) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(390 447) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(427 447) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(464 447) scale(0.85)" fill="#B55E3B" color="#B55E3B" clip-path="url(#half)"><use href="#glyph" xlink:href="#glyph"/></g>
+<line x1="60" y1="511" x2="1420" y2="511" stroke="#B55E3B" opacity=".20"/>
+<text x="62" y="542" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#243738" text-anchor="start">法国</text>
+<text x="63" y="567" font-family="Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="#62706D" text-anchor="start">France</text>
+<text x="1417" y="553" font-family="Noto Sans CJK SC, sans-serif" font-size="35" font-weight="800" fill="#3E596F" text-anchor="end">27,716</text>
+<text x="1417" y="576" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#62706D" text-anchor="end">km</text>
+<g transform="translate(353 529) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(390 529) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(427 529) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<line x1="60" y1="593" x2="1420" y2="593" stroke="#B55E3B" opacity=".20"/>
+<rect x="45" y="595" width="1390" height="77" rx="8" fill="#B55E3B" opacity=".065"/>
+<text x="62" y="624" font-family="Noto Sans CJK SC, sans-serif" font-size="26" font-weight="700" fill="#243738" text-anchor="start">意大利</text>
+<text x="63" y="649" font-family="Noto Sans CJK SC, sans-serif" font-size="16" font-weight="400" fill="#62706D" text-anchor="start">Italy</text>
+<text x="1417" y="635" font-family="Noto Sans CJK SC, sans-serif" font-size="35" font-weight="800" fill="#3E596F" text-anchor="end">17,305</text>
+<text x="1417" y="658" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#62706D" text-anchor="end">km</text>
+<g transform="translate(353 611) scale(0.85)" fill="#B55E3B" color="#B55E3B"><use href="#glyph" xlink:href="#glyph"/></g>
+<g transform="translate(390 611) scale(0.85)" fill="#B55E3B" color="#B55E3B" clip-path="url(#half)"><use href="#glyph" xlink:href="#glyph"/></g>
+<line x1="60" y1="675" x2="1420" y2="675" stroke="#B55E3B" opacity=".20"/>
+<rect x="0" y="690" width="1480" height="96" fill="#B55E3B"/>
+<text x="55" y="719" font-family="Noto Sans CJK SC, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="start">铁路营业线路长度；不等于轨道长度或客运量</text>
+<text x="55" y="747" font-family="Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#FFFFFF" text-anchor="start">选取2021年同口径有记录的五国，不称全球排名。</text>
+<text x="55" y="772" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start">World Bank WDI | IS.RRS.TOTL.KM; UIC RAILISA</text>
+<text x="1423" y="772" font-family="Noto Sans CJK SC, sans-serif" font-size="17" font-weight="600" fill="#FFFFFF" text-anchor="end">苏灵云 / 3230608226</text>
+</svg>

@@ -1,1 +1,4 @@
-record_id,region,country,year,sector,freshwater_withdrawal_km3,symbol_unit_km3,displayed_symbols,definition,source_id
+record_id,category_zh,category_en,year,raw_value,raw_unit,display_value,display_unit,symbol_unit,displayed_symbols,whole_symbols,half_symbols,rounding_error_display_unit,source_url,evidence_status
+R01,农业,Agriculture,资料页未指定,69,%,69,%,1,69,69,0,0,https://www.fao.org/aquastat/en/overview/methodology/water-use/,公开汇总事实；程序复算；人工抽查待确认
+R02,工业,Industry,资料页未指定,19,%,19,%,1,19,19,0,0,https://www.fao.org/aquastat/en/overview/methodology/water-use/,公开汇总事实；程序复算；人工抽查待确认
+R03,市政（含生活）,Municipal,资料页未指定,12,%,12,%,1,12,12,0,0,https://www.fao.org/aquastat/en/overview/methodology/water-use/,公开汇总事实；程序复算；人工抽查待确认

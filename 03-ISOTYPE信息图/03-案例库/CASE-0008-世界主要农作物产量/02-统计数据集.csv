@@ -1,1 +1,9 @@
-record_id,area,country_code,year,item,item_code,element,production_tonnes,symbol_unit_tonnes,displayed_symbols,source_id
+record_id,category_zh,category_en,year,raw_value,raw_unit,display_value,display_unit,symbol_unit,displayed_symbols,whole_symbols,half_symbols,rounding_error_display_unit,source_url,evidence_status
+R01,甘蔗,Sugar cane,2024,1939782021.3,吨,1939.7820213,百万吨,100,19.5,19,1,10.2179787,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
+R02,玉米,Maize,2024,1218205573.8,吨,1218.2055738,百万吨,100,12,12,0,-18.2055738,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
+R03,稻米,Rice,2024,820223277.9,吨,820.2232779,百万吨,100,8,8,0,-20.2232779,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
+R04,小麦,Wheat,2024,798481711.1,吨,798.4817111,百万吨,100,8,8,0,1.5182889,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
+R05,油棕果,Oil palm fruit,2024,418696914.1,吨,418.6969141,百万吨,100,4,4,0,-18.6969141,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
+R06,大豆,Soya beans,2024,397671688.6,吨,397.6716886,百万吨,100,4,4,0,2.3283114,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
+R07,马铃薯,Potatoes,2024,390428972.9,吨,390.4289729,百万吨,100,4,4,0,9.5710271,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
+R08,木薯,Cassava,2024,341905934.3,吨,341.9059343,百万吨,100,3.5,3,1,8.0940657,https://research-groups.usask.ca/akml/figures-and-tables/tables/worldwide.php,公开汇总事实；程序复算；人工抽查待确认
