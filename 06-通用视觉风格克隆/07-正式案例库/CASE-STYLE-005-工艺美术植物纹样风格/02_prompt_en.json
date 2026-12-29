@@ -1,0 +1,97 @@
+{
+  "profile_id": "STYLE-005",
+  "version": "R01",
+  "theme": "Luna Herbarium",
+  "mode": "extract_apply_audit",
+  "rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "Maintain ornament, not a perspective scene"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "Deep indigo with sage, gold and cream"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "Define forms with flat colors"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "Stagger moths, flowers and vines"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "Large moth modules, tiny seed pods"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "Flat fills with fine leaf veins"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "Keep contours crisp and curves continuous"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "Concentrate detail on petals and wing veins"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "Use subtle texture, no folds"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "Replace with luna moths, ferns, moonflowers and pods"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "Keep even density and readable gaps"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "Use moth/flower value rhythm as anchors"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "Symmetric skeleton with curved variation"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "Square swatch, without typography"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "Build distinctly new repeat motifs"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "No copied tile; seamless edges untested"
+    }
+  ],
+  "palette": [
+    "#102239",
+    "#82906C",
+    "#CFC095",
+    "#C49042",
+    "#B16A50"
+  ],
+  "negative_prompt": "Do not copy the original composition, signatures, seals, logos, watermarks or characters; do not reuse old cases; no invented data.",
+  "usage": "Structured prompt export; actual prompt stored separately"
+}

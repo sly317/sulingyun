@@ -1,0 +1,97 @@
+{
+  "profile_id": "STYLE-004",
+  "version": "R01",
+  "theme": "Rainbound Tram",
+  "mode": "extract_apply_audit",
+  "rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "Retain broad color planes and print-like linework"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "Cool dominant range with warm lantern accents"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "Use limited value steps, not photoreal lighting"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "Use diagonal street and tracks in the new scene"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "Maintain depth through descending scale"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "Cross the scene with fine rain and subtle print grain"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "Keep foreground edges crisp and background quiet"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "Focus detail on tram and lantern"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "Avoid oppressive grain"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "Replace with tram, umbrellas and canal street"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "Reserve sky and limit pedestrians"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "Make lantern and tram focal anchors"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "Contrast tracks with rain"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "Portrait layout, omit cartouches and seals"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "Replace beams with track and railing repetition"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "No signatures or copied bridge geometry"
+    }
+  ],
+  "palette": [
+    "#263B43",
+    "#688C91",
+    "#93A6A6",
+    "#DDBB83",
+    "#B66B43"
+  ],
+  "negative_prompt": "Do not copy the original composition, signatures, seals, logos, watermarks or characters; do not reuse old cases; no invented data.",
+  "usage": "Structured prompt export; actual prompt stored separately"
+}

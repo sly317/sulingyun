@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "STYLE-004",
+  "profile_version": "0.1.0",
+  "status": "draft",
+  "metadata": {
+    "created_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "author": "AI-assisted course archive",
+    "language": "zh-CN",
+    "description": "江户木版画风格",
+    "tags": [
+      "original_theme_transfer",
+      "historical_reference"
+    ]
+  },
+  "source": {
+    "reference_ids": [
+      "The Metropolitan Museum of Art, JP2522"
+    ],
+    "analysis_report_paths": [
+      "02-视觉风格分析.md"
+    ],
+    "source_description": "歌川广重《大桥安宅骤雨》",
+    "source_rights_note": "馆藏标明 Public Domain；馆藏图像预览已读取，JPEG 原样入库。"
+  },
+  "analysis_policy": {
+    "separate_observation_from_interpretation": true,
+    "evidence_types": [
+      "observation",
+      "inference",
+      "design_choice"
+    ]
+  },
+  "dimensions": {
+    "style_identity": {
+      "dimension_id": "A1",
+      "name": "风格本体",
+      "status": "observed",
+      "observation": "蓝灰雨景木版语言",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "保持大色面与线条的印刷感"
+    },
+    "color_system": {
+      "dimension_id": "B1",
+      "name": "色彩系统",
+      "status": "observed",
+      "observation": "青绿河面、灰天、暖桥面",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "冷色主导，暖色灯光点缀"
+    },
+    "lighting_system": {
+      "dimension_id": "B2",
+      "name": "光线系统",
+      "status": "observed",
+      "observation": "天空暗、近处桥面亮，平面化",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "用有限明暗而非真实光追"
+    },
+    "spatial_composition": {
+      "dimension_id": "B3",
+      "name": "空间构图",
+      "status": "observed",
+      "observation": "斜桥截入画面，远岸水平展开",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "新场景以岸街和轨道斜向组织"
+    },
+    "scale_relationships": {
+      "dimension_id": "B4",
+      "name": "尺度关系",
+      "status": "observed",
+      "observation": "近桥尺度大，人物小，远岸缩小",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "保持近中远尺度递减"
+    },
+    "rendering_language": {
+      "dimension_id": "C1",
+      "name": "表现语言",
+      "status": "observed",
+      "observation": "密雨线、清晰墨线与色面",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "细雨线贯穿，色面少量颗粒"
+    },
+    "edge_characteristics": {
+      "dimension_id": "C2",
+      "name": "边缘特征",
+      "status": "observed",
+      "observation": "木结构硬边，雨幕弱化远景",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "前景硬边、远处低对比"
+    },
+    "finish_quality": {
+      "dimension_id": "C3",
+      "name": "完成度",
+      "status": "observed",
+      "observation": "桥梁结构与雨线细致",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "集中细节在电车与灯笼"
+    },
+    "material_texture": {
+      "dimension_id": "C4",
+      "name": "材质纹理",
+      "status": "observed",
+      "observation": "纸面印刷微纹理",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "避免全图过重颗粒"
+    },
+    "subject_design": {
+      "dimension_id": "D1",
+      "name": "主体设计",
+      "status": "observed",
+      "observation": "桥上行人及舟",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "替换为现代电车、伞、人行道"
+    },
+    "information_density": {
+      "dimension_id": "E1",
+      "name": "信息密度",
+      "status": "observed",
+      "observation": "上部雨幕留空，近桥密集",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "留天空负空间，控制行人数量"
+    },
+    "visual_anchors": {
+      "dimension_id": "E2",
+      "name": "视觉锚点",
+      "status": "observed",
+      "observation": "斜桥为主锚，暖黄伞聚焦",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "以灯笼及电车作焦点"
+    },
+    "visual_tension": {
+      "dimension_id": "E3",
+      "name": "视觉张力",
+      "status": "observed",
+      "observation": "斜结构与竖雨线交叉",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "斜轨与雨幕形成张力"
+    },
+    "layout_typography": {
+      "dimension_id": "F1",
+      "name": "版式与字体",
+      "status": "observed",
+      "observation": "竖幅与小题签，非现代排字",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "竖幅，不复刻题签和印章"
+    },
+    "symbols_geometry": {
+      "dimension_id": "F2",
+      "name": "符号与几何",
+      "status": "observed",
+      "observation": "重复细线与几何桥桁",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "轨道与栏杆替代桥桁"
+    },
+    "local_constraints": {
+      "dimension_id": "F3",
+      "name": "局部约束",
+      "status": "observed",
+      "observation": "原作签名与版记专属",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "禁止仿签名；不复刻桥位"
+    }
+  },
+  "style_rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "保持大色面与线条的印刷感"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "冷色主导，暖色灯光点缀"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "用有限明暗而非真实光追"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "新场景以岸街和轨道斜向组织"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "保持近中远尺度递减"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "细雨线贯穿，色面少量颗粒"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "前景硬边、远处低对比"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "集中细节在电车与灯笼"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "避免全图过重颗粒"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "替换为现代电车、伞、人行道"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "留天空负空间，控制行人数量"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "以灯笼及电车作焦点"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "斜轨与雨幕形成张力"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "竖幅，不复刻题签和印章"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "轨道与栏杆替代桥桁"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "禁止仿签名；不复刻桥位"
+    }
+  ],
+  "constraints": {
+    "must_preserve": [
+      "保持大色面与线条的印刷感",
+      "冷色主导，暖色灯光点缀",
+      "用有限明暗而非真实光追",
+      "新场景以岸街和轨道斜向组织",
+      "保持近中远尺度递减",
+      "细雨线贯穿，色面少量颗粒",
+      "前景硬边、远处低对比",
+      "集中细节在电车与灯笼",
+      "避免全图过重颗粒",
+      "替换为现代电车、伞、人行道",
+      "留天空负空间，控制行人数量",
+      "以灯笼及电车作焦点",
+      "斜轨与雨幕形成张力",
+      "竖幅，不复刻题签和印章",
+      "轨道与栏杆替代桥桁",
+      "禁止仿签名；不复刻桥位"
+    ],
+    "must_avoid": [
+      "不复制原作具体构图、署名、印章、标志、水印或现有角色；不套用旧案例；不将图形当数据。"
+    ],
+    "modifiable": [
+      "雨巷电车",
+      "画布、主题对象与布局"
+    ],
+    "project_specific": [
+      "雨巷电车"
+    ]
+  },
+  "exclusions": [
+    "原具体主题、署名和构图",
+    "未验证的作者工艺推断"
+  ],
+  "change_log": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-29",
+      "change_type": "created",
+      "summary": "新馆藏参考及纯文本主题迁移；本人审核待确认",
+      "author": "AI",
+      "review_status": "draft"
+    }
+  ]
+}

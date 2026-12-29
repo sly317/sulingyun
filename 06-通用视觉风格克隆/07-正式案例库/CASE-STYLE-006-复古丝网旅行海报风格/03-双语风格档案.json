@@ -1,0 +1,376 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "STYLE-006",
+  "profile_version": "0.1.0",
+  "status": "provisional",
+  "profile_name": {
+    "zh": "复古丝网旅行海报风格",
+    "en": "Vintage screenprint travel poster"
+  },
+  "theme": {
+    "zh": "海角观星站",
+    "en": "Cape Observatory"
+  },
+  "source": {
+    "url": "https://www.loc.gov/pictures/item/98518589/",
+    "reference": "Library of Congress, 98518589 / LC-USZC2-833",
+    "rights": "LOC 检索记录标注 No known restrictions on publication；馆藏详情直开未成功。研究缩略图来自二级网页图像检索，是原海报局部（下部被裁切），不冒称馆藏高清原件。另附 USU 馆藏转载目录核对。"
+  },
+  "palette": [
+    "#102F50",
+    "#087783",
+    "#F0D797",
+    "#D46A3D",
+    "#EC816A"
+  ],
+  "palette_basis": "design_choice; approximate not sampled",
+  "dimensions": [
+    {
+      "key": "style_identity",
+      "dimension_id": "A1",
+      "name_zh": "风格本体",
+      "name_en": "style identity",
+      "observation_zh": "WPA丝网旅游海报、大块图形",
+      "observation_en": "WPA screenprint tourism graphic",
+      "transfer_guidance_zh": "提取复古旅游海报平面语法",
+      "transfer_guidance_en": "Extract vintage travel-poster visual grammar",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "color_system",
+      "dimension_id": "B1",
+      "name_zh": "色彩系统",
+      "name_en": "color system",
+      "observation_zh": "灰蓝天空、绿植、棕崖、奶油瀑布",
+      "observation_en": "Grey-blue sky, green foliage, brown cliffs, cream waterfall",
+      "transfer_guidance_zh": "保留有限色块，允许海岸暮色色板变化",
+      "transfer_guidance_en": "Limit ink colors; adapt to coastal twilight",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "lighting_system",
+      "dimension_id": "B2",
+      "name_zh": "光线系统",
+      "name_en": "lighting",
+      "observation_zh": "浅瀑布与深山体对比",
+      "observation_en": "Pale waterfall contrasts darker cliffs",
+      "transfer_guidance_zh": "奶油建筑与深海蓝形成对比",
+      "transfer_guidance_en": "Contrast cream architecture with navy",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "spatial_composition",
+      "dimension_id": "B3",
+      "name_zh": "空间构图",
+      "name_en": "spatial composition",
+      "observation_zh": "标题在上，层叠山峦与中央瀑布",
+      "observation_en": "Title above layered mountains and central waterfall",
+      "transfer_guidance_zh": "大块天空留标题位，建筑偏左、海面偏右",
+      "transfer_guidance_en": "Reserve upper sky; offset building and sea",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "scale_relationships",
+      "dimension_id": "B4",
+      "name_zh": "尺度关系",
+      "name_en": "scale relationships",
+      "observation_zh": "大瀑布与山体主导，树群作框景",
+      "observation_en": "Large waterfall and cliffs framed by trees",
+      "transfer_guidance_zh": "建筑中景、阶梯前景、灯塔远景",
+      "transfer_guidance_en": "Observatory midground, stairs near, lighthouse far",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "rendering_language",
+      "dimension_id": "C1",
+      "name_zh": "表现语言",
+      "name_en": "rendering language",
+      "observation_zh": "色块平涂与边缘颗粒",
+      "observation_en": "Flat ink planes and grain at edges",
+      "transfer_guidance_zh": "有限色阶，轻微印刷颗粒",
+      "transfer_guidance_en": "Limited value steps and light print grain",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "edge_characteristics",
+      "dimension_id": "C2",
+      "name_zh": "边缘特征",
+      "name_en": "edge characteristics",
+      "observation_zh": "山体轮廓简化，植物边缘点状",
+      "observation_en": "Simplified mountain silhouettes, dotted foliage edges",
+      "transfer_guidance_zh": "硬边建筑及粗略岩层",
+      "transfer_guidance_en": "Crisp architecture and simplified rocks",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "finish_quality",
+      "dimension_id": "C3",
+      "name_zh": "完成度",
+      "name_en": "finish quality",
+      "observation_zh": "层次简化，细节集中于轮廓",
+      "observation_en": "Simplified layers with contour details",
+      "transfer_guidance_zh": "透视阶梯结构清楚，避免写实繁复",
+      "transfer_guidance_en": "Clear stair structure, avoid photoreal complexity",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "material_texture",
+      "dimension_id": "C4",
+      "name_zh": "材质纹理",
+      "name_en": "material texture",
+      "observation_zh": "纸张及丝网颗粒感",
+      "observation_en": "Paper and screenprint texture",
+      "transfer_guidance_zh": "轻微颗粒，不用立体渲染材质",
+      "transfer_guidance_en": "Subtle grain, no 3D material rendering",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "subject_design",
+      "dimension_id": "D1",
+      "name_zh": "主体设计",
+      "name_en": "subject design",
+      "observation_zh": "瀑布、山峦、森林",
+      "observation_en": "Waterfall, hills and forest",
+      "transfer_guidance_zh": "改成海角、天文台、海、阶梯",
+      "transfer_guidance_en": "Replace with cape, observatory, sea and stairs",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "information_density",
+      "dimension_id": "E1",
+      "name_zh": "信息密度",
+      "name_en": "information density",
+      "observation_zh": "大形状低信息密度，少量文字",
+      "observation_en": "Low-density large shapes and sparse text",
+      "transfer_guidance_zh": "控制标记、保持开放天空",
+      "transfer_guidance_en": "Limit marks and reserve open sky",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "visual_anchors",
+      "dimension_id": "E2",
+      "name_zh": "视觉锚点",
+      "name_en": "visual anchors",
+      "observation_zh": "中央垂直奶油瀑布",
+      "observation_en": "Central vertical cream waterfall",
+      "transfer_guidance_zh": "左侧奶油天文台和弯阶梯作锚",
+      "transfer_guidance_en": "Use cream observatory and winding stairs as anchor",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "visual_tension",
+      "dimension_id": "E3",
+      "name_zh": "视觉张力",
+      "name_en": "visual tension",
+      "observation_zh": "垂直瀑布与水平山层形成对比",
+      "observation_en": "Vertical waterfall versus horizontal layers",
+      "transfer_guidance_zh": "弯阶梯与地平线构成动态对比",
+      "transfer_guidance_en": "Contrast winding stairs and horizon",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "layout_typography",
+      "dimension_id": "F1",
+      "name_zh": "版式与字体",
+      "name_en": "layout typography",
+      "observation_zh": "原图可见上部衬线标题；下部预览裁切",
+      "observation_en": "Upper serif headline visible; lower preview cropped",
+      "transfer_guidance_zh": "不生成原有字样，预留标题区",
+      "transfer_guidance_en": "Omit original text; reserve a title area",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "symbols_geometry",
+      "dimension_id": "F2",
+      "name_zh": "符号与几何",
+      "name_en": "symbols and geometry",
+      "observation_zh": "几何色块与剪影山体",
+      "observation_en": "Geometric masses and mountain silhouettes",
+      "transfer_guidance_zh": "以建筑圆顶、弧阶梯、岩石剪影重组",
+      "transfer_guidance_en": "Compose dome, curved stairs and rock silhouettes",
+      "evidence": "参考样图.png"
+    },
+    {
+      "key": "local_constraints",
+      "dimension_id": "F3",
+      "name_zh": "局部约束",
+      "name_en": "local constraints",
+      "observation_zh": "原标识与具体瀑布构图不复刻",
+      "observation_en": "No replication of marks or waterfall layout",
+      "transfer_guidance_zh": "不使用原旅行局标志；下部细节待核",
+      "transfer_guidance_en": "No original travel bureau marks; lower detail unverified",
+      "evidence": "参考样图.png"
+    }
+  ],
+  "rules": {
+    "zh": [
+      {
+        "id": "R01",
+        "dimension": "A1",
+        "rule": "提取复古旅游海报平面语法"
+      },
+      {
+        "id": "R02",
+        "dimension": "B1",
+        "rule": "保留有限色块，允许海岸暮色色板变化"
+      },
+      {
+        "id": "R03",
+        "dimension": "B2",
+        "rule": "奶油建筑与深海蓝形成对比"
+      },
+      {
+        "id": "R04",
+        "dimension": "B3",
+        "rule": "大块天空留标题位，建筑偏左、海面偏右"
+      },
+      {
+        "id": "R05",
+        "dimension": "B4",
+        "rule": "建筑中景、阶梯前景、灯塔远景"
+      },
+      {
+        "id": "R06",
+        "dimension": "C1",
+        "rule": "有限色阶，轻微印刷颗粒"
+      },
+      {
+        "id": "R07",
+        "dimension": "C2",
+        "rule": "硬边建筑及粗略岩层"
+      },
+      {
+        "id": "R08",
+        "dimension": "C3",
+        "rule": "透视阶梯结构清楚，避免写实繁复"
+      },
+      {
+        "id": "R09",
+        "dimension": "C4",
+        "rule": "轻微颗粒，不用立体渲染材质"
+      },
+      {
+        "id": "R10",
+        "dimension": "D1",
+        "rule": "改成海角、天文台、海、阶梯"
+      },
+      {
+        "id": "R11",
+        "dimension": "E1",
+        "rule": "控制标记、保持开放天空"
+      },
+      {
+        "id": "R12",
+        "dimension": "E2",
+        "rule": "左侧奶油天文台和弯阶梯作锚"
+      },
+      {
+        "id": "R13",
+        "dimension": "E3",
+        "rule": "弯阶梯与地平线构成动态对比"
+      },
+      {
+        "id": "R14",
+        "dimension": "F1",
+        "rule": "不生成原有字样，预留标题区"
+      },
+      {
+        "id": "R15",
+        "dimension": "F2",
+        "rule": "以建筑圆顶、弧阶梯、岩石剪影重组"
+      },
+      {
+        "id": "R16",
+        "dimension": "F3",
+        "rule": "不使用原旅行局标志；下部细节待核"
+      }
+    ],
+    "en": [
+      {
+        "id": "R01",
+        "dimension": "A1",
+        "rule": "Extract vintage travel-poster visual grammar"
+      },
+      {
+        "id": "R02",
+        "dimension": "B1",
+        "rule": "Limit ink colors; adapt to coastal twilight"
+      },
+      {
+        "id": "R03",
+        "dimension": "B2",
+        "rule": "Contrast cream architecture with navy"
+      },
+      {
+        "id": "R04",
+        "dimension": "B3",
+        "rule": "Reserve upper sky; offset building and sea"
+      },
+      {
+        "id": "R05",
+        "dimension": "B4",
+        "rule": "Observatory midground, stairs near, lighthouse far"
+      },
+      {
+        "id": "R06",
+        "dimension": "C1",
+        "rule": "Limited value steps and light print grain"
+      },
+      {
+        "id": "R07",
+        "dimension": "C2",
+        "rule": "Crisp architecture and simplified rocks"
+      },
+      {
+        "id": "R08",
+        "dimension": "C3",
+        "rule": "Clear stair structure, avoid photoreal complexity"
+      },
+      {
+        "id": "R09",
+        "dimension": "C4",
+        "rule": "Subtle grain, no 3D material rendering"
+      },
+      {
+        "id": "R10",
+        "dimension": "D1",
+        "rule": "Replace with cape, observatory, sea and stairs"
+      },
+      {
+        "id": "R11",
+        "dimension": "E1",
+        "rule": "Limit marks and reserve open sky"
+      },
+      {
+        "id": "R12",
+        "dimension": "E2",
+        "rule": "Use cream observatory and winding stairs as anchor"
+      },
+      {
+        "id": "R13",
+        "dimension": "E3",
+        "rule": "Contrast winding stairs and horizon"
+      },
+      {
+        "id": "R14",
+        "dimension": "F1",
+        "rule": "Omit original text; reserve a title area"
+      },
+      {
+        "id": "R15",
+        "dimension": "F2",
+        "rule": "Compose dome, curved stairs and rock silhouettes"
+      },
+      {
+        "id": "R16",
+        "dimension": "F3",
+        "rule": "No original travel bureau marks; lower detail unverified"
+      }
+    ]
+  },
+  "review": {
+    "scope": "AI visual review only",
+    "user_review": "pending",
+    "teacher_review": "pending"
+  }
+}

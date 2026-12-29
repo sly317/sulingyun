@@ -1,0 +1,97 @@
+{
+  "profile_id": "STYLE-004",
+  "version": "R01",
+  "theme": "雨巷电车",
+  "mode": "extract_apply_audit",
+  "rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "保持大色面与线条的印刷感"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "冷色主导，暖色灯光点缀"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "用有限明暗而非真实光追"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "新场景以岸街和轨道斜向组织"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "保持近中远尺度递减"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "细雨线贯穿，色面少量颗粒"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "前景硬边、远处低对比"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "集中细节在电车与灯笼"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "避免全图过重颗粒"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "替换为现代电车、伞、人行道"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "留天空负空间，控制行人数量"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "以灯笼及电车作焦点"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "斜轨与雨幕形成张力"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "竖幅，不复刻题签和印章"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "轨道与栏杆替代桥桁"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "禁止仿签名；不复刻桥位"
+    }
+  ],
+  "palette": [
+    "#263B43",
+    "#688C91",
+    "#93A6A6",
+    "#DDBB83",
+    "#B66B43"
+  ],
+  "negative_prompt": "不复制原作具体构图、署名、印章、标志、水印或现有角色；不套用旧案例；不将图形当数据。",
+  "usage": "结构化派生档案；实际工具英文提示词另存"
+}

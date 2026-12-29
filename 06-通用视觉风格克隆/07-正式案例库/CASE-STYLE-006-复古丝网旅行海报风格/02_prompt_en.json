@@ -1,0 +1,97 @@
+{
+  "profile_id": "STYLE-006",
+  "version": "R01",
+  "theme": "Cape Observatory",
+  "mode": "extract_apply_audit",
+  "rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "Extract vintage travel-poster visual grammar"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "Limit ink colors; adapt to coastal twilight"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "Contrast cream architecture with navy"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "Reserve upper sky; offset building and sea"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "Observatory midground, stairs near, lighthouse far"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "Limited value steps and light print grain"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "Crisp architecture and simplified rocks"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "Clear stair structure, avoid photoreal complexity"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "Subtle grain, no 3D material rendering"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "Replace with cape, observatory, sea and stairs"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "Limit marks and reserve open sky"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "Use cream observatory and winding stairs as anchor"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "Contrast winding stairs and horizon"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "Omit original text; reserve a title area"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "Compose dome, curved stairs and rock silhouettes"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "No original travel bureau marks; lower detail unverified"
+    }
+  ],
+  "palette": [
+    "#102F50",
+    "#087783",
+    "#F0D797",
+    "#D46A3D",
+    "#EC816A"
+  ],
+  "negative_prompt": "Do not copy the original composition, signatures, seals, logos, watermarks or characters; do not reuse old cases; no invented data.",
+  "usage": "Structured prompt export; actual prompt stored separately"
+}

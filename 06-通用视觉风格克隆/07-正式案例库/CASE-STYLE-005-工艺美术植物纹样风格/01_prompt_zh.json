@@ -1,0 +1,97 @@
+{
+  "profile_id": "STYLE-005",
+  "version": "R01",
+  "theme": "月夜蝶谷",
+  "mode": "extract_apply_audit",
+  "rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "保持装饰而非透视场景"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "深靛底配草绿和暖金奶油"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "以色块区分形体"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "以蛾、花、藤交替错位"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "蛾为大单元，种荚小单元"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "平涂与纤细叶脉"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "保证轮廓清晰和曲线连贯"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "细节集中于花瓣和翅脉"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "轻纹理，不模拟折皱"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "改成月蛾、蕨类、月光花、种荚"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "保持均匀密度及可辨间隙"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "以蛾和花的明度节律做锚"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "对称骨架加曲线变化"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "方幅、无文字排版"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "建立有差异的独立模体"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "不复制原单元、未测试无缝拼接"
+    }
+  ],
+  "palette": [
+    "#102239",
+    "#82906C",
+    "#CFC095",
+    "#C49042",
+    "#B16A50"
+  ],
+  "negative_prompt": "不复制原作具体构图、署名、印章、标志、水印或现有角色；不套用旧案例；不将图形当数据。",
+  "usage": "结构化派生档案；实际工具英文提示词另存"
+}

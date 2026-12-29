@@ -1,0 +1,21 @@
+{
+  "case_id": "STYLE-004",
+  "round": "R01",
+  "date": "2026-12-29",
+  "tool": "ChatGPT image generation",
+  "method": "text_only; source images were analyzed separately, not supplied to generation",
+  "actual_prompt_path": "generation_prompt.txt",
+  "reference_preview": {
+    "path": "参考样图.jpg",
+    "git_blob_sha": "ddc8bf8b14fe3df89695871801951406afaa04d1"
+  },
+  "output": {
+    "path": "STYLE-004-R01-主题迁移.png",
+    "git_blob_sha": "6bc20f429e3de2bd0ba1175e990a3191efe4a40c",
+    "size": "1024×1536",
+    "format": "PNG"
+  },
+  "seed": null,
+  "model_version": null,
+  "notes": "工具未返回具体种子/模型版本；未编造。"
+}

@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "STYLE-005",
+  "profile_version": "0.1.0",
+  "status": "draft",
+  "metadata": {
+    "created_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "author": "AI-assisted course archive",
+    "language": "zh-CN",
+    "description": "工艺美术植物纹样风格",
+    "tags": [
+      "original_theme_transfer",
+      "historical_reference"
+    ]
+  },
+  "source": {
+    "reference_ids": [
+      "Cleveland Museum of Art, 1937.696"
+    ],
+    "analysis_report_paths": [
+      "02-视觉风格分析.md"
+    ],
+    "source_description": "William Morris设计《Strawberry Thief》",
+    "source_rights_note": "CMA 开放访问，允许复制、修改与分发；馆藏 JPEG 预览原样入库。"
+  },
+  "analysis_policy": {
+    "separate_observation_from_interpretation": true,
+    "evidence_types": [
+      "observation",
+      "inference",
+      "design_choice"
+    ]
+  },
+  "dimensions": {
+    "style_identity": {
+      "dimension_id": "A1",
+      "name": "风格本体",
+      "status": "observed",
+      "observation": "平面手工织物装饰",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "保持装饰而非透视场景"
+    },
+    "color_system": {
+      "dimension_id": "B1",
+      "name": "色彩系统",
+      "status": "observed",
+      "observation": "靛蓝底、绿叶、橙红及黄花",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "深靛底配草绿和暖金奶油"
+    },
+    "lighting_system": {
+      "dimension_id": "B2",
+      "name": "光线系统",
+      "status": "observed",
+      "observation": "无统一写实光源",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "以色块区分形体"
+    },
+    "spatial_composition": {
+      "dimension_id": "B3",
+      "name": "空间构图",
+      "status": "observed",
+      "observation": "鸟、花、蔓交错重复，近镜像",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "以蛾、花、藤交替错位"
+    },
+    "scale_relationships": {
+      "dimension_id": "B4",
+      "name": "尺度关系",
+      "status": "observed",
+      "observation": "中型鸟与大型花，小叶填隙",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "蛾为大单元，种荚小单元"
+    },
+    "rendering_language": {
+      "dimension_id": "C1",
+      "name": "表现语言",
+      "status": "observed",
+      "observation": "块印与细节线组合",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "平涂与纤细叶脉"
+    },
+    "edge_characteristics": {
+      "dimension_id": "C2",
+      "name": "边缘特征",
+      "status": "observed",
+      "observation": "叶片边缘锐利、曲线连续",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "保证轮廓清晰和曲线连贯"
+    },
+    "finish_quality": {
+      "dimension_id": "C3",
+      "name": "完成度",
+      "status": "observed",
+      "observation": "重复花、叶具丰富内纹",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "细节集中于花瓣和翅脉"
+    },
+    "material_texture": {
+      "dimension_id": "C4",
+      "name": "材质纹理",
+      "status": "observed",
+      "observation": "染色布与印刷质地",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "轻纹理，不模拟折皱"
+    },
+    "subject_design": {
+      "dimension_id": "D1",
+      "name": "主体设计",
+      "status": "observed",
+      "observation": "成对鸟与草莓",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "改成月蛾、蕨类、月光花、种荚"
+    },
+    "information_density": {
+      "dimension_id": "E1",
+      "name": "信息密度",
+      "status": "observed",
+      "observation": "高密度连续填充但深色间隙清楚",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "保持均匀密度及可辨间隙"
+    },
+    "visual_anchors": {
+      "dimension_id": "E2",
+      "name": "视觉锚点",
+      "status": "observed",
+      "observation": "成对鸟与中央花形成节律",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "以蛾和花的明度节律做锚"
+    },
+    "visual_tension": {
+      "dimension_id": "E3",
+      "name": "视觉张力",
+      "status": "observed",
+      "observation": "镜像秩序对抗藤蔓曲线",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "对称骨架加曲线变化"
+    },
+    "layout_typography": {
+      "dimension_id": "F1",
+      "name": "版式与字体",
+      "status": "observed",
+      "observation": "面料整幅图案，无叙事标题",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "方幅、无文字排版"
+    },
+    "symbols_geometry": {
+      "dimension_id": "F2",
+      "name": "符号与几何",
+      "status": "observed",
+      "observation": "叶形、花瓣和对称轴构成重复单元",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "建立有差异的独立模体"
+    },
+    "local_constraints": {
+      "dimension_id": "F3",
+      "name": "局部约束",
+      "status": "observed",
+      "observation": "具体草莓鸟形属原作",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.jpg"
+      ],
+      "confidence": null,
+      "transfer_guidance": "不复制原单元、未测试无缝拼接"
+    }
+  },
+  "style_rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "保持装饰而非透视场景"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "深靛底配草绿和暖金奶油"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "以色块区分形体"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "以蛾、花、藤交替错位"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "蛾为大单元，种荚小单元"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "平涂与纤细叶脉"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "保证轮廓清晰和曲线连贯"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "细节集中于花瓣和翅脉"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "轻纹理，不模拟折皱"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "改成月蛾、蕨类、月光花、种荚"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "保持均匀密度及可辨间隙"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "以蛾和花的明度节律做锚"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "对称骨架加曲线变化"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "方幅、无文字排版"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "建立有差异的独立模体"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "不复制原单元、未测试无缝拼接"
+    }
+  ],
+  "constraints": {
+    "must_preserve": [
+      "保持装饰而非透视场景",
+      "深靛底配草绿和暖金奶油",
+      "以色块区分形体",
+      "以蛾、花、藤交替错位",
+      "蛾为大单元，种荚小单元",
+      "平涂与纤细叶脉",
+      "保证轮廓清晰和曲线连贯",
+      "细节集中于花瓣和翅脉",
+      "轻纹理，不模拟折皱",
+      "改成月蛾、蕨类、月光花、种荚",
+      "保持均匀密度及可辨间隙",
+      "以蛾和花的明度节律做锚",
+      "对称骨架加曲线变化",
+      "方幅、无文字排版",
+      "建立有差异的独立模体",
+      "不复制原单元、未测试无缝拼接"
+    ],
+    "must_avoid": [
+      "不复制原作具体构图、署名、印章、标志、水印或现有角色；不套用旧案例；不将图形当数据。"
+    ],
+    "modifiable": [
+      "月夜蝶谷",
+      "画布、主题对象与布局"
+    ],
+    "project_specific": [
+      "月夜蝶谷"
+    ]
+  },
+  "exclusions": [
+    "原具体主题、署名和构图",
+    "未验证的作者工艺推断"
+  ],
+  "change_log": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-29",
+      "change_type": "created",
+      "summary": "新馆藏参考及纯文本主题迁移；本人审核待确认",
+      "author": "AI",
+      "review_status": "draft"
+    }
+  ]
+}

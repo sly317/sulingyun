@@ -1,0 +1,376 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "STYLE-004",
+  "profile_version": "0.1.0",
+  "status": "provisional",
+  "profile_name": {
+    "zh": "江户木版画风格",
+    "en": "Edo woodblock rain scene"
+  },
+  "theme": {
+    "zh": "雨巷电车",
+    "en": "Rainbound Tram"
+  },
+  "source": {
+    "url": "https://www.metmuseum.org/art/collection/search/55433",
+    "reference": "The Metropolitan Museum of Art, JP2522",
+    "rights": "馆藏标明 Public Domain；馆藏图像预览已读取，JPEG 原样入库。"
+  },
+  "palette": [
+    "#263B43",
+    "#688C91",
+    "#93A6A6",
+    "#DDBB83",
+    "#B66B43"
+  ],
+  "palette_basis": "design_choice; approximate not sampled",
+  "dimensions": [
+    {
+      "key": "style_identity",
+      "dimension_id": "A1",
+      "name_zh": "风格本体",
+      "name_en": "style identity",
+      "observation_zh": "蓝灰雨景木版语言",
+      "observation_en": "Muted rain-scene woodblock vocabulary",
+      "transfer_guidance_zh": "保持大色面与线条的印刷感",
+      "transfer_guidance_en": "Retain broad color planes and print-like linework",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "color_system",
+      "dimension_id": "B1",
+      "name_zh": "色彩系统",
+      "name_en": "color system",
+      "observation_zh": "青绿河面、灰天、暖桥面",
+      "observation_en": "Blue-green water, grey sky, warm bridge",
+      "transfer_guidance_zh": "冷色主导，暖色灯光点缀",
+      "transfer_guidance_en": "Cool dominant range with warm lantern accents",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "lighting_system",
+      "dimension_id": "B2",
+      "name_zh": "光线系统",
+      "name_en": "lighting",
+      "observation_zh": "天空暗、近处桥面亮，平面化",
+      "observation_en": "Dark sky, bright bridge; flattened light",
+      "transfer_guidance_zh": "用有限明暗而非真实光追",
+      "transfer_guidance_en": "Use limited value steps, not photoreal lighting",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "spatial_composition",
+      "dimension_id": "B3",
+      "name_zh": "空间构图",
+      "name_en": "spatial composition",
+      "observation_zh": "斜桥截入画面，远岸水平展开",
+      "observation_en": "Diagonal bridge against layered distant shore",
+      "transfer_guidance_zh": "新场景以岸街和轨道斜向组织",
+      "transfer_guidance_en": "Use diagonal street and tracks in the new scene",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "scale_relationships",
+      "dimension_id": "B4",
+      "name_zh": "尺度关系",
+      "name_en": "scale relationships",
+      "observation_zh": "近桥尺度大，人物小，远岸缩小",
+      "observation_en": "Large foreground bridge, tiny figures and shore",
+      "transfer_guidance_zh": "保持近中远尺度递减",
+      "transfer_guidance_en": "Maintain depth through descending scale",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "rendering_language",
+      "dimension_id": "C1",
+      "name_zh": "表现语言",
+      "name_en": "rendering language",
+      "observation_zh": "密雨线、清晰墨线与色面",
+      "observation_en": "Fine rain lines, clear ink contours and color planes",
+      "transfer_guidance_zh": "细雨线贯穿，色面少量颗粒",
+      "transfer_guidance_en": "Cross the scene with fine rain and subtle print grain",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "edge_characteristics",
+      "dimension_id": "C2",
+      "name_zh": "边缘特征",
+      "name_en": "edge characteristics",
+      "observation_zh": "木结构硬边，雨幕弱化远景",
+      "observation_en": "Hard structural edges, softer distant shore",
+      "transfer_guidance_zh": "前景硬边、远处低对比",
+      "transfer_guidance_en": "Keep foreground edges crisp and background quiet",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "finish_quality",
+      "dimension_id": "C3",
+      "name_zh": "完成度",
+      "name_en": "finish quality",
+      "observation_zh": "桥梁结构与雨线细致",
+      "observation_en": "Detailed bridge structure and rain lines",
+      "transfer_guidance_zh": "集中细节在电车与灯笼",
+      "transfer_guidance_en": "Focus detail on tram and lantern",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "material_texture",
+      "dimension_id": "C4",
+      "name_zh": "材质纹理",
+      "name_en": "material texture",
+      "observation_zh": "纸面印刷微纹理",
+      "observation_en": "Subtle printed-paper surface",
+      "transfer_guidance_zh": "避免全图过重颗粒",
+      "transfer_guidance_en": "Avoid oppressive grain",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "subject_design",
+      "dimension_id": "D1",
+      "name_zh": "主体设计",
+      "name_en": "subject design",
+      "observation_zh": "桥上行人及舟",
+      "observation_en": "Pedestrians on bridge and boat",
+      "transfer_guidance_zh": "替换为现代电车、伞、人行道",
+      "transfer_guidance_en": "Replace with tram, umbrellas and canal street",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "information_density",
+      "dimension_id": "E1",
+      "name_zh": "信息密度",
+      "name_en": "information density",
+      "observation_zh": "上部雨幕留空，近桥密集",
+      "observation_en": "Open rain field, denser foreground",
+      "transfer_guidance_zh": "留天空负空间，控制行人数量",
+      "transfer_guidance_en": "Reserve sky and limit pedestrians",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "visual_anchors",
+      "dimension_id": "E2",
+      "name_zh": "视觉锚点",
+      "name_en": "visual anchors",
+      "observation_zh": "斜桥为主锚，暖黄伞聚焦",
+      "observation_en": "Bridge and ochre umbrellas form anchors",
+      "transfer_guidance_zh": "以灯笼及电车作焦点",
+      "transfer_guidance_en": "Make lantern and tram focal anchors",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "visual_tension",
+      "dimension_id": "E3",
+      "name_zh": "视觉张力",
+      "name_en": "visual tension",
+      "observation_zh": "斜结构与竖雨线交叉",
+      "observation_en": "Diagonal structure crosses vertical rain lines",
+      "transfer_guidance_zh": "斜轨与雨幕形成张力",
+      "transfer_guidance_en": "Contrast tracks with rain",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "layout_typography",
+      "dimension_id": "F1",
+      "name_zh": "版式与字体",
+      "name_en": "layout typography",
+      "observation_zh": "竖幅与小题签，非现代排字",
+      "observation_en": "Portrait print with small cartouche",
+      "transfer_guidance_zh": "竖幅，不复刻题签和印章",
+      "transfer_guidance_en": "Portrait layout, omit cartouches and seals",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "symbols_geometry",
+      "dimension_id": "F2",
+      "name_zh": "符号与几何",
+      "name_en": "symbols and geometry",
+      "observation_zh": "重复细线与几何桥桁",
+      "observation_en": "Repeated fine lines and geometric beams",
+      "transfer_guidance_zh": "轨道与栏杆替代桥桁",
+      "transfer_guidance_en": "Replace beams with track and railing repetition",
+      "evidence": "参考样图.jpg"
+    },
+    {
+      "key": "local_constraints",
+      "dimension_id": "F3",
+      "name_zh": "局部约束",
+      "name_en": "local constraints",
+      "observation_zh": "原作签名与版记专属",
+      "observation_en": "Original signatures and publishing marks",
+      "transfer_guidance_zh": "禁止仿签名；不复刻桥位",
+      "transfer_guidance_en": "No signatures or copied bridge geometry",
+      "evidence": "参考样图.jpg"
+    }
+  ],
+  "rules": {
+    "zh": [
+      {
+        "id": "R01",
+        "dimension": "A1",
+        "rule": "保持大色面与线条的印刷感"
+      },
+      {
+        "id": "R02",
+        "dimension": "B1",
+        "rule": "冷色主导，暖色灯光点缀"
+      },
+      {
+        "id": "R03",
+        "dimension": "B2",
+        "rule": "用有限明暗而非真实光追"
+      },
+      {
+        "id": "R04",
+        "dimension": "B3",
+        "rule": "新场景以岸街和轨道斜向组织"
+      },
+      {
+        "id": "R05",
+        "dimension": "B4",
+        "rule": "保持近中远尺度递减"
+      },
+      {
+        "id": "R06",
+        "dimension": "C1",
+        "rule": "细雨线贯穿，色面少量颗粒"
+      },
+      {
+        "id": "R07",
+        "dimension": "C2",
+        "rule": "前景硬边、远处低对比"
+      },
+      {
+        "id": "R08",
+        "dimension": "C3",
+        "rule": "集中细节在电车与灯笼"
+      },
+      {
+        "id": "R09",
+        "dimension": "C4",
+        "rule": "避免全图过重颗粒"
+      },
+      {
+        "id": "R10",
+        "dimension": "D1",
+        "rule": "替换为现代电车、伞、人行道"
+      },
+      {
+        "id": "R11",
+        "dimension": "E1",
+        "rule": "留天空负空间，控制行人数量"
+      },
+      {
+        "id": "R12",
+        "dimension": "E2",
+        "rule": "以灯笼及电车作焦点"
+      },
+      {
+        "id": "R13",
+        "dimension": "E3",
+        "rule": "斜轨与雨幕形成张力"
+      },
+      {
+        "id": "R14",
+        "dimension": "F1",
+        "rule": "竖幅，不复刻题签和印章"
+      },
+      {
+        "id": "R15",
+        "dimension": "F2",
+        "rule": "轨道与栏杆替代桥桁"
+      },
+      {
+        "id": "R16",
+        "dimension": "F3",
+        "rule": "禁止仿签名；不复刻桥位"
+      }
+    ],
+    "en": [
+      {
+        "id": "R01",
+        "dimension": "A1",
+        "rule": "Retain broad color planes and print-like linework"
+      },
+      {
+        "id": "R02",
+        "dimension": "B1",
+        "rule": "Cool dominant range with warm lantern accents"
+      },
+      {
+        "id": "R03",
+        "dimension": "B2",
+        "rule": "Use limited value steps, not photoreal lighting"
+      },
+      {
+        "id": "R04",
+        "dimension": "B3",
+        "rule": "Use diagonal street and tracks in the new scene"
+      },
+      {
+        "id": "R05",
+        "dimension": "B4",
+        "rule": "Maintain depth through descending scale"
+      },
+      {
+        "id": "R06",
+        "dimension": "C1",
+        "rule": "Cross the scene with fine rain and subtle print grain"
+      },
+      {
+        "id": "R07",
+        "dimension": "C2",
+        "rule": "Keep foreground edges crisp and background quiet"
+      },
+      {
+        "id": "R08",
+        "dimension": "C3",
+        "rule": "Focus detail on tram and lantern"
+      },
+      {
+        "id": "R09",
+        "dimension": "C4",
+        "rule": "Avoid oppressive grain"
+      },
+      {
+        "id": "R10",
+        "dimension": "D1",
+        "rule": "Replace with tram, umbrellas and canal street"
+      },
+      {
+        "id": "R11",
+        "dimension": "E1",
+        "rule": "Reserve sky and limit pedestrians"
+      },
+      {
+        "id": "R12",
+        "dimension": "E2",
+        "rule": "Make lantern and tram focal anchors"
+      },
+      {
+        "id": "R13",
+        "dimension": "E3",
+        "rule": "Contrast tracks with rain"
+      },
+      {
+        "id": "R14",
+        "dimension": "F1",
+        "rule": "Portrait layout, omit cartouches and seals"
+      },
+      {
+        "id": "R15",
+        "dimension": "F2",
+        "rule": "Replace beams with track and railing repetition"
+      },
+      {
+        "id": "R16",
+        "dimension": "F3",
+        "rule": "No signatures or copied bridge geometry"
+      }
+    ]
+  },
+  "review": {
+    "scope": "AI visual review only",
+    "user_review": "pending",
+    "teacher_review": "pending"
+  }
+}

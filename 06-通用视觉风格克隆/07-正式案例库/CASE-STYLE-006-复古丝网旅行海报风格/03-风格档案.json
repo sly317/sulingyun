@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "STYLE-006",
+  "profile_version": "0.1.0",
+  "status": "draft",
+  "metadata": {
+    "created_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "author": "AI-assisted course archive",
+    "language": "zh-CN",
+    "description": "复古丝网旅行海报风格",
+    "tags": [
+      "original_theme_transfer",
+      "historical_reference"
+    ]
+  },
+  "source": {
+    "reference_ids": [
+      "Library of Congress, 98518589 / LC-USZC2-833"
+    ],
+    "analysis_report_paths": [
+      "02-视觉风格分析.md"
+    ],
+    "source_description": "Harry Herzog《See America. Visit the national parks》",
+    "source_rights_note": "LOC 检索记录标注 No known restrictions on publication；馆藏详情直开未成功。研究缩略图来自二级网页图像检索，是原海报局部（下部被裁切），不冒称馆藏高清原件。另附 USU 馆藏转载目录核对。"
+  },
+  "analysis_policy": {
+    "separate_observation_from_interpretation": true,
+    "evidence_types": [
+      "observation",
+      "inference",
+      "design_choice"
+    ]
+  },
+  "dimensions": {
+    "style_identity": {
+      "dimension_id": "A1",
+      "name": "风格本体",
+      "status": "observed",
+      "observation": "WPA丝网旅游海报、大块图形",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "提取复古旅游海报平面语法"
+    },
+    "color_system": {
+      "dimension_id": "B1",
+      "name": "色彩系统",
+      "status": "observed",
+      "observation": "灰蓝天空、绿植、棕崖、奶油瀑布",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "保留有限色块，允许海岸暮色色板变化"
+    },
+    "lighting_system": {
+      "dimension_id": "B2",
+      "name": "光线系统",
+      "status": "observed",
+      "observation": "浅瀑布与深山体对比",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "奶油建筑与深海蓝形成对比"
+    },
+    "spatial_composition": {
+      "dimension_id": "B3",
+      "name": "空间构图",
+      "status": "observed",
+      "observation": "标题在上，层叠山峦与中央瀑布",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "大块天空留标题位，建筑偏左、海面偏右"
+    },
+    "scale_relationships": {
+      "dimension_id": "B4",
+      "name": "尺度关系",
+      "status": "observed",
+      "observation": "大瀑布与山体主导，树群作框景",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "建筑中景、阶梯前景、灯塔远景"
+    },
+    "rendering_language": {
+      "dimension_id": "C1",
+      "name": "表现语言",
+      "status": "observed",
+      "observation": "色块平涂与边缘颗粒",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "有限色阶，轻微印刷颗粒"
+    },
+    "edge_characteristics": {
+      "dimension_id": "C2",
+      "name": "边缘特征",
+      "status": "observed",
+      "observation": "山体轮廓简化，植物边缘点状",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "硬边建筑及粗略岩层"
+    },
+    "finish_quality": {
+      "dimension_id": "C3",
+      "name": "完成度",
+      "status": "observed",
+      "observation": "层次简化，细节集中于轮廓",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "透视阶梯结构清楚，避免写实繁复"
+    },
+    "material_texture": {
+      "dimension_id": "C4",
+      "name": "材质纹理",
+      "status": "observed",
+      "observation": "纸张及丝网颗粒感",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "轻微颗粒，不用立体渲染材质"
+    },
+    "subject_design": {
+      "dimension_id": "D1",
+      "name": "主体设计",
+      "status": "observed",
+      "observation": "瀑布、山峦、森林",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "改成海角、天文台、海、阶梯"
+    },
+    "information_density": {
+      "dimension_id": "E1",
+      "name": "信息密度",
+      "status": "observed",
+      "observation": "大形状低信息密度，少量文字",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "控制标记、保持开放天空"
+    },
+    "visual_anchors": {
+      "dimension_id": "E2",
+      "name": "视觉锚点",
+      "status": "observed",
+      "observation": "中央垂直奶油瀑布",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "左侧奶油天文台和弯阶梯作锚"
+    },
+    "visual_tension": {
+      "dimension_id": "E3",
+      "name": "视觉张力",
+      "status": "observed",
+      "observation": "垂直瀑布与水平山层形成对比",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "弯阶梯与地平线构成动态对比"
+    },
+    "layout_typography": {
+      "dimension_id": "F1",
+      "name": "版式与字体",
+      "status": "observed",
+      "observation": "原图可见上部衬线标题；下部预览裁切",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "不生成原有字样，预留标题区"
+    },
+    "symbols_geometry": {
+      "dimension_id": "F2",
+      "name": "符号与几何",
+      "status": "observed",
+      "observation": "几何色块与剪影山体",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "以建筑圆顶、弧阶梯、岩石剪影重组"
+    },
+    "local_constraints": {
+      "dimension_id": "F3",
+      "name": "局部约束",
+      "status": "observed",
+      "observation": "原标识与具体瀑布构图不复刻",
+      "interpretation": "依据参考可见区域提炼；非实测",
+      "attributes": {},
+      "evidence": [
+        "参考样图.png"
+      ],
+      "confidence": null,
+      "transfer_guidance": "不使用原旅行局标志；下部细节待核"
+    }
+  },
+  "style_rules": [
+    {
+      "id": "R01",
+      "dimension": "A1",
+      "rule": "提取复古旅游海报平面语法"
+    },
+    {
+      "id": "R02",
+      "dimension": "B1",
+      "rule": "保留有限色块，允许海岸暮色色板变化"
+    },
+    {
+      "id": "R03",
+      "dimension": "B2",
+      "rule": "奶油建筑与深海蓝形成对比"
+    },
+    {
+      "id": "R04",
+      "dimension": "B3",
+      "rule": "大块天空留标题位，建筑偏左、海面偏右"
+    },
+    {
+      "id": "R05",
+      "dimension": "B4",
+      "rule": "建筑中景、阶梯前景、灯塔远景"
+    },
+    {
+      "id": "R06",
+      "dimension": "C1",
+      "rule": "有限色阶，轻微印刷颗粒"
+    },
+    {
+      "id": "R07",
+      "dimension": "C2",
+      "rule": "硬边建筑及粗略岩层"
+    },
+    {
+      "id": "R08",
+      "dimension": "C3",
+      "rule": "透视阶梯结构清楚，避免写实繁复"
+    },
+    {
+      "id": "R09",
+      "dimension": "C4",
+      "rule": "轻微颗粒，不用立体渲染材质"
+    },
+    {
+      "id": "R10",
+      "dimension": "D1",
+      "rule": "改成海角、天文台、海、阶梯"
+    },
+    {
+      "id": "R11",
+      "dimension": "E1",
+      "rule": "控制标记、保持开放天空"
+    },
+    {
+      "id": "R12",
+      "dimension": "E2",
+      "rule": "左侧奶油天文台和弯阶梯作锚"
+    },
+    {
+      "id": "R13",
+      "dimension": "E3",
+      "rule": "弯阶梯与地平线构成动态对比"
+    },
+    {
+      "id": "R14",
+      "dimension": "F1",
+      "rule": "不生成原有字样，预留标题区"
+    },
+    {
+      "id": "R15",
+      "dimension": "F2",
+      "rule": "以建筑圆顶、弧阶梯、岩石剪影重组"
+    },
+    {
+      "id": "R16",
+      "dimension": "F3",
+      "rule": "不使用原旅行局标志；下部细节待核"
+    }
+  ],
+  "constraints": {
+    "must_preserve": [
+      "提取复古旅游海报平面语法",
+      "保留有限色块，允许海岸暮色色板变化",
+      "奶油建筑与深海蓝形成对比",
+      "大块天空留标题位，建筑偏左、海面偏右",
+      "建筑中景、阶梯前景、灯塔远景",
+      "有限色阶，轻微印刷颗粒",
+      "硬边建筑及粗略岩层",
+      "透视阶梯结构清楚，避免写实繁复",
+      "轻微颗粒，不用立体渲染材质",
+      "改成海角、天文台、海、阶梯",
+      "控制标记、保持开放天空",
+      "左侧奶油天文台和弯阶梯作锚",
+      "弯阶梯与地平线构成动态对比",
+      "不生成原有字样，预留标题区",
+      "以建筑圆顶、弧阶梯、岩石剪影重组",
+      "不使用原旅行局标志；下部细节待核"
+    ],
+    "must_avoid": [
+      "不复制原作具体构图、署名、印章、标志、水印或现有角色；不套用旧案例；不将图形当数据。"
+    ],
+    "modifiable": [
+      "海角观星站",
+      "画布、主题对象与布局"
+    ],
+    "project_specific": [
+      "海角观星站"
+    ]
+  },
+  "exclusions": [
+    "原具体主题、署名和构图",
+    "未验证的作者工艺推断"
+  ],
+  "change_log": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-29",
+      "change_type": "created",
+      "summary": "新馆藏参考及纯文本主题迁移；本人审核待确认",
+      "author": "AI",
+      "review_status": "draft"
+    }
+  ]
+}
