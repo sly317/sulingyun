@@ -51,3 +51,21 @@
 - 任何保留完整标题、图例、作者署名和版权信息的原始发布页面。
 
 若无法取得足以比对的高清原图，则保留“来源待核”，不补数值、不推断作者、不声称已获得授权。
+
+
+## 五、补充发现：2014年同期媒体指向CrowdStrike原始信息图
+
+本轮进一步查到 *The Register* 于2014年1月23日发布的报道《Spies spy: CrowdStrike report says cyberspooks are EVERYWHERE》。报道第118行明确写道：CrowdStrike有一张信息图总结网络如何成为全球间谍冲突的舞台，并将“infographic”链接指向CrowdStrike自有域名的历史图片资源：
+
+- 同期报道：[The Register，2014-01-23](https://www.theregister.com/security/2014/01/23/spies-spy-crowdstrike-report-says-cyberspooks-are-everywhere/)
+- 报道所链接的CrowdStrike原始图片URL：[infographic_web.jpg](https://www.crowdstrike.com/sites/all/themes/crowdstrike2/css/imgs/global-threat/infographic_web.jpg)
+
+**证据价值：** 这是目前比2013年度报告PDF更直接的原始信息图线索。它确认CrowdStrike在2014年同期发布过一张配套信息图。但图片链接当前无法通过网页读取工具直接打开，因此尚不能确认该图是否与课程第36页左、右两张图相同，也不能确认它是否包含“PER INDUSTRY”或“GEOGRAPHICALLY”两个面板。
+
+**下一步必须做图像比对：**
+1. 获取上述历史JPEG的可视图像；
+2. 与课程PDF第36页左、右图分别比较标题、构图、图例、颜色、标注、画布比例；
+3. 若完全匹配，记录其官方原图URL、发布机构和日期；
+4. 若仅主题相近，仍标记为“相关信息图，不是已确认原图”。
+
+当前结论更新为：2013年度报告PDF已找到；2014年同期媒体报道及CrowdStrike官方信息图URL已找到；课程原图是否为该JPEG或其裁切/拆分版本，仍待视觉比对。
