@@ -1,0 +1,2 @@
+record_id,indicator_name,value,unit,source_record_ids,transformation,evidence_status
+DER01,近30天中度或高度压力,81.0,%,ST03|ST04,52.5+28.5,程序计算（原报告独立等级）
